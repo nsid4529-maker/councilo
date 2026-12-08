@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "demo": false,
+  "council": "newham",
+  "accounts": {
+    "newham": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-newham",
+          "type": "move-recovery",
+          "title": "Review council tax charged after moving out",
+          "status": "Awaiting council",
+          "due": "2026-12-08",
+          "dateKind": "check",
+          "deadline": "2026-12-12",
+          "checkDate": "2026-12-08",
+          "urgent": false,
+          "notes": "",
+          "logs": [
+            {
+              "date": "2026-12-01",
+              "text": "Post-move charge recovery: I sent the correction or review request myself. Reference: SYNTHETIC-REPORT. Synthetic report recorded Recorded by the resident; Borough did not send or independently verify this event."
+            }
+          ],
+          "moveRecovery": {
+            "version": 1,
+            "oldCouncil": "newham",
+            "accountReference": "SYNTHETIC-V28-NEWHAM",
+            "oldAddress": "1 Synthetic Former Road",
+            "oldPostcode": "E1 1AA",
+            "referralOrganisation": "Synthetic recovery team",
+            "referralReference": "SYNTHETIC-REF",
+            "priorReportReference": "",
+            "moveOutDate": "2026-08-01",
+            "tenancyEndDate": "2026-08-31",
+            "ownershipEndDate": "",
+            "newOccupancyDate": "2026-08-15",
+            "disputedFrom": "2026-09-01",
+            "disputedTo": "2026-11-30",
+            "noticeDate": "2026-11-20",
+            "deadline": "2026-12-12",
+            "priorReportDate": "",
+            "disputedPence": 12000,
+            "priorReport": "not-reported",
+            "evidence": [
+              "tenancy",
+              "bill",
+              "referral-notice"
+            ],
+            "checkDate": "2026-12-08",
+            "draft": "Subject: Review disputed council tax charges after moving out\n\nDear Newham Council Tax team,\n\nPlease review the council tax account for 1 Synthetic Former Road E1 1AA. Account reference: SYNTHETIC-V28-NEWHAM.\n\nActual move-out date: 2026-08-01. Tenancy end date: 2026-08-31. Ownership end date: not recorded. These are different dates; I am asking you to confirm the correct liability period rather than assuming liability ended when I moved.\n\nI understand later occupancy at the old property began on 2026-08-15. Please check the relevant records. I am not providing other occupiers’ personal details or treating this date alone as proof that my liability ended.\n\nDisputed billed period: 2026-09-01 to 2026-11-30. Amount I am asking you to review: £120.00 (disputed amount, not a confirmed amount due or refund).\n\nI did not report the move at the time. Please tell me what is needed to correct the account.\n\nCorrespondence date: 2026-11-20. Exact deadline copied from correspondence: 2026-12-12.\n\nThe correspondence refers to Synthetic recovery team under reference SYNTHETIC-REF. Please confirm who instructed the referral, its current stage and who I should contact about the disputed amount. I am not assuming that this organisation owns the debt or that a particular enforcement stage applies.\n\nPlease check the billed dates and any evidence, explain the decision, and issue a corrected final bill or itemised statement if appropriate. Please confirm in writing whether recovery or collection action can be paused while this is reviewed, and whether you will notify any organisation you instructed. This request does not mean a pause has been agreed.\n\nEvidence I can provide:\n• Tenancy agreement or end-date evidence\n• Bill or statement showing the disputed period\n• Referral or collection correspondence\nNo documents are attached to this draft.\n\nPlease confirm receipt, the next steps and any further evidence you need.",
+            "reviewed": true,
+            "events": [
+              {
+                "id": "10000000-0000-4000-8000-000000000001",
+                "kind": "reported",
+                "date": "2026-12-01",
+                "reference": "SYNTHETIC-REPORT",
+                "note": "Synthetic report recorded",
+                "snapshot": {
+                  "version": 1,
+                  "oldCouncil": "newham",
+                  "accountReference": "SYNTHETIC-V28-NEWHAM",
+                  "oldAddress": "1 Synthetic Former Road",
+                  "oldPostcode": "E1 1AA",
+                  "referralOrganisation": "Synthetic recovery team",
+                  "referralReference": "SYNTHETIC-REF",
+                  "priorReportReference": "",
+                  "moveOutDate": "2026-08-01",
+                  "tenancyEndDate": "2026-08-31",
+                  "ownershipEndDate": "",
+                  "newOccupancyDate": "2026-08-15",
+                  "disputedFrom": "2026-09-01",
+                  "disputedTo": "2026-11-30",
+                  "noticeDate": "2026-11-20",
+                  "deadline": "2026-12-12",
+                  "priorReportDate": "",
+                  "disputedPence": 12000,
+                  "priorReport": "not-reported",
+                  "evidence": [
+                    "tenancy",
+                    "bill",
+                    "referral-notice"
+                  ],
+                  "draft": "Subject: Review disputed council tax charges after moving out\n\nDear Newham Council Tax team,\n\nPlease review the council tax account for 1 Synthetic Former Road E1 1AA. Account reference: SYNTHETIC-V28-NEWHAM.\n\nActual move-out date: 2026-08-01. Tenancy end date: 2026-08-31. Ownership end date: not recorded. These are different dates; I am asking you to confirm the correct liability period rather than assuming liability ended when I moved.\n\nI understand later occupancy at the old property began on 2026-08-15. Please check the relevant records. I am not providing other occupiers’ personal details or treating this date alone as proof that my liability ended.\n\nDisputed billed period: 2026-09-01 to 2026-11-30. Amount I am asking you to review: £120.00 (disputed amount, not a confirmed amount due or refund).\n\nI did not report the move at the time. Please tell me what is needed to correct the account.\n\nCorrespondence date: 2026-11-20. Exact deadline copied from correspondence: 2026-12-12.\n\nThe correspondence refers to Synthetic recovery team under reference SYNTHETIC-REF. Please confirm who instructed the referral, its current stage and who I should contact about the disputed amount. I am not assuming that this organisation owns the debt or that a particular enforcement stage applies.\n\nPlease check the billed dates and any evidence, explain the decision, and issue a corrected final bill or itemised statement if appropriate. Please confirm in writing whether recovery or collection action can be paused while this is reviewed, and whether you will notify any organisation you instructed. This request does not mean a pause has been agreed.\n\nEvidence I can provide:\n• Tenancy agreement or end-date evidence\n• Bill or statement showing the disputed period\n• Referral or collection correspondence\nNo documents are attached to this draft.\n\nPlease confirm receipt, the next steps and any further evidence you need."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "payments": []
+    },
+    "southwark": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-southwark",
+          "type": "move-recovery",
+          "title": "Review council tax charged after moving out",
+          "status": "Awaiting council",
+          "due": "2026-12-08",
+          "dateKind": "check",
+          "deadline": "2026-12-12",
+          "checkDate": "2026-12-08",
+          "urgent": false,
+          "notes": "",
+          "logs": [
+            {
+              "date": "2026-12-01",
+              "text": "Post-move charge recovery: I sent the correction or review request myself. Reference: SYNTHETIC-REPORT. Synthetic report recorded Recorded by the resident; Borough did not send or independently verify this event."
+            }
+          ],
+          "moveRecovery": {
+            "version": 1,
+            "oldCouncil": "southwark",
+            "accountReference": "SYNTHETIC-V28-SOUTHWARK",
+            "oldAddress": "1 Synthetic Former Road",
+            "oldPostcode": "E1 1AA",
+            "referralOrganisation": "Synthetic recovery team",
+            "referralReference": "SYNTHETIC-REF",
+            "priorReportReference": "",
+            "moveOutDate": "2026-08-01",
+            "tenancyEndDate": "2026-08-31",
+            "ownershipEndDate": "",
+            "newOccupancyDate": "2026-08-15",
+            "disputedFrom": "2026-09-01",
+            "disputedTo": "2026-11-30",
+            "noticeDate": "2026-11-20",
+            "deadline": "2026-12-12",
+            "priorReportDate": "",
+            "disputedPence": 12000,
+            "priorReport": "not-reported",
+            "evidence": [
+              "tenancy",
+              "bill",
+              "referral-notice"
+            ],
+            "checkDate": "2026-12-08",
+            "draft": "Subject: Review disputed council tax charges after moving out\n\nDear Southwark Council Tax team,\n\nPlease review the council tax account for 1 Synthetic Former Road E1 1AA. Account reference: SYNTHETIC-V28-SOUTHWARK.\n\nActual move-out date: 2026-08-01. Tenancy end date: 2026-08-31. Ownership end date: not recorded. These are different dates; I am asking you to confirm the correct liability period rather than assuming liability ended when I moved.\n\nI understand later occupancy at the old property began on 2026-08-15. Please check the relevant records. I am not providing other occupiers’ personal details or treating this date alone as proof that my liability ended.\n\nDisputed billed period: 2026-09-01 to 2026-11-30. Amount I am asking you to review: £120.00 (disputed amount, not a confirmed amount due or refund).\n\nI did not report the move at the time. Please tell me what is needed to correct the account.\n\nCorrespondence date: 2026-11-20. Exact deadline copied from correspondence: 2026-12-12.\n\nThe correspondence refers to Synthetic recovery team under reference SYNTHETIC-REF. Please confirm who instructed the referral, its current stage and who I should contact about the disputed amount. I am not assuming that this organisation owns the debt or that a particular enforcement stage applies.\n\nPlease check the billed dates and any evidence, explain the decision, and issue a corrected final bill or itemised statement if appropriate. Please confirm in writing whether recovery or collection action can be paused while this is reviewed, and whether you will notify any organisation you instructed. This request does not mean a pause has been agreed.\n\nEvidence I can provide:\n• Tenancy agreement or end-date evidence\n• Bill or statement showing the disputed period\n• Referral or collection correspondence\nNo documents are attached to this draft.\n\nPlease confirm receipt, the next steps and any further evidence you need.",
+            "reviewed": true,
+            "events": [
+              {
+                "id": "10000000-0000-4000-8000-000000000002",
+                "kind": "reported",
+                "date": "2026-12-01",
+                "reference": "SYNTHETIC-REPORT",
+                "note": "Synthetic report recorded",
+                "snapshot": {
+                  "version": 1,
+                  "oldCouncil": "southwark",
+                  "accountReference": "SYNTHETIC-V28-SOUTHWARK",
+                  "oldAddress": "1 Synthetic Former Road",
+                  "oldPostcode": "E1 1AA",
+                  "referralOrganisation": "Synthetic recovery team",
+                  "referralReference": "SYNTHETIC-REF",
+                  "priorReportReference": "",
+                  "moveOutDate": "2026-08-01",
+                  "tenancyEndDate": "2026-08-31",
+                  "ownershipEndDate": "",
+                  "newOccupancyDate": "2026-08-15",
+                  "disputedFrom": "2026-09-01",
+                  "disputedTo": "2026-11-30",
+                  "noticeDate": "2026-11-20",
+                  "deadline": "2026-12-12",
+                  "priorReportDate": "",
+                  "disputedPence": 12000,
+                  "priorReport": "not-reported",
+                  "evidence": [
+                    "tenancy",
+                    "bill",
+                    "referral-notice"
+                  ],
+                  "draft": "Subject: Review disputed council tax charges after moving out\n\nDear Southwark Council Tax team,\n\nPlease review the council tax account for 1 Synthetic Former Road E1 1AA. Account reference: SYNTHETIC-V28-SOUTHWARK.\n\nActual move-out date: 2026-08-01. Tenancy end date: 2026-08-31. Ownership end date: not recorded. These are different dates; I am asking you to confirm the correct liability period rather than assuming liability ended when I moved.\n\nI understand later occupancy at the old property began on 2026-08-15. Please check the relevant records. I am not providing other occupiers’ personal details or treating this date alone as proof that my liability ended.\n\nDisputed billed period: 2026-09-01 to 2026-11-30. Amount I am asking you to review: £120.00 (disputed amount, not a confirmed amount due or refund).\n\nI did not report the move at the time. Please tell me what is needed to correct the account.\n\nCorrespondence date: 2026-11-20. Exact deadline copied from correspondence: 2026-12-12.\n\nThe correspondence refers to Synthetic recovery team under reference SYNTHETIC-REF. Please confirm who instructed the referral, its current stage and who I should contact about the disputed amount. I am not assuming that this organisation owns the debt or that a particular enforcement stage applies.\n\nPlease check the billed dates and any evidence, explain the decision, and issue a corrected final bill or itemised statement if appropriate. Please confirm in writing whether recovery or collection action can be paused while this is reviewed, and whether you will notify any organisation you instructed. This request does not mean a pause has been agreed.\n\nEvidence I can provide:\n• Tenancy agreement or end-date evidence\n• Bill or statement showing the disputed period\n• Referral or collection correspondence\nNo documents are attached to this draft.\n\nPlease confirm receipt, the next steps and any further evidence you need."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "payments": []
+    }
+  }
+}

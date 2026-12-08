@@ -1,0 +1,20 @@
+import {installCasePreparationSaves} from './helpers/preparation-saves.js';
+import {codeIndex} from './helpers/source-code.js';
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import {freshState,isValidState,isValidStateTransition} from '../dist/model.js';
+import {freshAffordability,affordabilityFromCase,affordabilityCase,affordabilityDraft} from '../dist/affordability-model.js';
+import {validWorkspace} from '../worker/workspace.js';
+import {createCasePack} from '../dist/case-pack.js';
+const source=fs.readFileSync(new URL('../dist/app.js',import.meta.url),'utf8'),owner='a'.repeat(64);
+const record=()=>({...freshAffordability('newham'),offeredPence:12000,offeredFrequency:'monthly',firstPaymentDate:'2026-12-20',deadline:'2026-12-10',checkDate:'2026-12-08'});
+const candidate=()=>affordabilityCase(record(),affordabilityDraft(record(),'Newham'),null,'synthetic-fee');
+const meta={councilId:'newham',identityScope:owner,originalCase:null,storageConsent:true,reopen:false};
+function harness(save){const calls=[],state=freshState(false),store={identityScope:owner,revision:'r1',async save(candidate){calls.push(candidate);return save?save(candidate):{workspace:structuredClone(candidate),identityScope:owner};}};const runtime=vm.createContext({state,storageConsent:true,privateLocked:false,storageLoading:false,storageBusy:false,pendingWorkspaceWrite:null,storageWarning:'',workspaceStore:store,workspaceFormSignature:()=> 'synthetic-form',structuredClone,isValidState,isValidStateTransition,affordabilityFromCase,affordabilityCase,toast(){},render(){},$:()=>({disabled:false})});installCasePreparationSaves(runtime);
+ vm.runInContext('const account=()=>state.accounts[state.council];'+source.slice(codeIndex(source,'async function saveAffordability('),codeIndex(source,'async function saveRefundJourney(')),runtime);vm.runInContext(source.slice(codeIndex(source,'async function commitJourneyWorkspace('),codeIndex(source,'async function saveMovingJourney(')),runtime);return{runtime,store,calls};}
+test('payment plan persists existing workspace schema and selected case export includes preparation and exact draft',async()=>{const h=harness(),item=candidate();assert(await h.runtime.saveAffordability(item,meta));assert(isValidState(h.runtime.state));assert(validWorkspace(h.runtime.state));const pack=createCasePack({councilId:'newham',item,exportedOn:'2026-12-04'});assert(pack.includes(item.issue.draft));assert(pack.includes(item.notes));assert.equal(h.runtime.state.accounts.southwark.cases.length,0);});
+test('payment-plan save rejects stale scopes and unrelated case mutations',async()=>{for(const metadata of [{...meta,identityScope:'other'},{...meta,councilId:'southwark'},{...meta,reopen:undefined}]){const h=harness();assert.equal(await h.runtime.saveAffordability(candidate(),metadata),false);assert.equal(h.calls.length,0);}const h=harness(),item=candidate();item.logs=[{date:'2026-12-04',text:'Unreviewed injected log'}];assert.equal(await h.runtime.saveAffordability(item,meta),false);assert.equal(h.calls.length,0);});
+test('interrupted payment-plan save leaves original state and exact recoverable candidate',async()=>{const h=harness(async()=>{throw new Error('Synthetic interrupted save');}),before=structuredClone(h.runtime.state);assert.equal(await h.runtime.saveAffordability(candidate(),meta),false);assert.deepEqual(h.runtime.state,before);assert.equal(h.runtime.pendingWorkspaceWrite.workspace.accounts.newham.cases[0].id,'synthetic-fee');});
+test('payment-plan follow-up changes its personal date only from the exact original case',async()=>{const h=harness(),original=await h.runtime.saveAffordability(candidate(),meta),nextRecord={...record(),checkDate:'2026-12-09'},next=affordabilityCase(nextRecord,original.issue.draft,original,original.id);assert.equal(await h.runtime.saveAffordability(next,meta),false);const saved=await h.runtime.saveAffordability(next,{...meta,originalCase:original});assert.equal(saved.checkDate,'2026-12-09');});

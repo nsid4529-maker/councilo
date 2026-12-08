@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "demo": false,
+  "council": "newham",
+  "accounts": {
+    "newham": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-newham",
+          "type": "affordability",
+          "title": "Review an unaffordable council tax payment offer",
+          "status": "Draft",
+          "due": "2026-12-12",
+          "urgent": true,
+          "notes": "PAYMENT OFFER REVIEW — resident record v1\nCouncil: newham\nAccount reference: SYNTHETIC-V28-NEWHAM\nOffer reference: \nOffer date: \nCouncil offered payment (GBP): 250.00\nCouncil offered frequency: monthly\nFirst payment date on offer: \nMy optional proposal (GBP): 125.00\nMy proposal frequency: monthly\nAdviser step: not-contacted\nAdviser contact or appointment date: \nEvidence labels: \nNotice deadline: 2026-12-12\nHearing date: \nPersonal check date: 2026-12-08\nThis is my preparation record, not an affordability calculation, accepted arrangement, recovery hold or proof of sending.\nThis preparation does not ask for a full budget, income, savings, health, benefit, bank or payment-card details. Keep the full budget with a qualified adviser.",
+          "logs": [
+            {
+              "date": "2026-12-01",
+              "text": "RECOVERY SUPPORT — resident event v1\nEvent ID: 10000000-0000-4000-8000-000000000015\nEvent kind: request\nAccount at this event: SYNTHETIC-V28-NEWHAM\nRecipient / confirmer: Synthetic council team\nReference: SYNTHETIC-SUPPORT\nActual event note: Synthetic actual request\nAgreed amount (GBP): Not recorded\nAgreed frequency: unknown\nAgreed first payment date: \nConfirmed hold scope: \nConfirmed hold end date: \nNamed liability order reference: \nRelated event ID: \nWritten confirmation checked: No\nOrder names me — checked: No"
+            }
+          ],
+          "deadline": "2026-12-12",
+          "hearingDate": "",
+          "checkDate": "2026-12-08",
+          "dateKind": "notice",
+          "issue": {
+            "facts": {
+              "kind": "unaffordable-plan",
+              "intent": "inquiry",
+              "what": "I cannot manage the offered council tax payment plan. I need the options explained and a debt-advice handoff.",
+              "outcome": "Review the payment offer and confirm options and any actual recovery hold in writing.",
+              "contactDate": "",
+              "deadline": "2026-12-12",
+              "checkDate": "2026-12-08",
+              "reference": "",
+              "confirmation": "unsure",
+              "followUp": false,
+              "evidence": [],
+              "noticeStage": "",
+              "hearingDate": ""
+            },
+            "draft": "Dear newham Council Tax team,\n\nI cannot manage the payment offer as it stands. Please explain the options for reviewing it and how I can provide an adviser-prepared budget through an appropriate secure route.\n\nCouncil tax account: SYNTHETIC-V28-NEWHAM. Offer reference: not recorded; offer date: not recorded.\n\nPayment shown in the offer: £250.00. Frequency: Monthly. First payment date shown: not recorded.\n\nMy own proposal for discussion is £125.00 — Monthly. This is my suggestion, not an affordability recommendation or an agreed arrangement. Please confirm whether you can accept it or what alternatives and information are needed.\n\nDebt-advice step recorded by me: Not contacted yet.\n\nPlease confirm in writing whether any recovery hold has actually been agreed, what it covers, its start/end dates and what I must do about the current notice and payments. An enquiry, adviser appointment or acknowledgement does not confirm a hold or change an existing payment requirement.\n\nExact deadline copied from my notice: 2026-12-12.\n\nRecords I can check with an adviser:\nNo evidence labels selected yet.\nNo documents or budget are attached to this draft.\n\nPlease confirm receipt and the next steps. Borough has not assessed my finances, negotiated, paid or submitted this request."
+          }
+        }
+      ],
+      "payments": []
+    },
+    "southwark": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-southwark",
+          "type": "affordability",
+          "title": "Review an unaffordable council tax payment offer",
+          "status": "Draft",
+          "due": "2026-12-12",
+          "urgent": true,
+          "notes": "PAYMENT OFFER REVIEW — resident record v1\nCouncil: southwark\nAccount reference: SYNTHETIC-V28-SOUTHWARK\nOffer reference: \nOffer date: \nCouncil offered payment (GBP): 250.00\nCouncil offered frequency: monthly\nFirst payment date on offer: \nMy optional proposal (GBP): 125.00\nMy proposal frequency: monthly\nAdviser step: not-contacted\nAdviser contact or appointment date: \nEvidence labels: \nNotice deadline: 2026-12-12\nHearing date: \nPersonal check date: 2026-12-08\nThis is my preparation record, not an affordability calculation, accepted arrangement, recovery hold or proof of sending.\nThis preparation does not ask for a full budget, income, savings, health, benefit, bank or payment-card details. Keep the full budget with a qualified adviser.",
+          "logs": [
+            {
+              "date": "2026-12-01",
+              "text": "RECOVERY SUPPORT — resident event v1\nEvent ID: 10000000-0000-4000-8000-000000000016\nEvent kind: request\nAccount at this event: SYNTHETIC-V28-SOUTHWARK\nRecipient / confirmer: Synthetic council team\nReference: SYNTHETIC-SUPPORT\nActual event note: Synthetic actual request\nAgreed amount (GBP): Not recorded\nAgreed frequency: unknown\nAgreed first payment date: \nConfirmed hold scope: \nConfirmed hold end date: \nNamed liability order reference: \nRelated event ID: \nWritten confirmation checked: No\nOrder names me — checked: No"
+            }
+          ],
+          "deadline": "2026-12-12",
+          "hearingDate": "",
+          "checkDate": "2026-12-08",
+          "dateKind": "notice",
+          "issue": {
+            "facts": {
+              "kind": "unaffordable-plan",
+              "intent": "inquiry",
+              "what": "I cannot manage the offered council tax payment plan. I need the options explained and a debt-advice handoff.",
+              "outcome": "Review the payment offer and confirm options and any actual recovery hold in writing.",
+              "contactDate": "",
+              "deadline": "2026-12-12",
+              "checkDate": "2026-12-08",
+              "reference": "",
+              "confirmation": "unsure",
+              "followUp": false,
+              "evidence": [],
+              "noticeStage": "",
+              "hearingDate": ""
+            },
+            "draft": "Dear southwark Council Tax team,\n\nI cannot manage the payment offer as it stands. Please explain the options for reviewing it and how I can provide an adviser-prepared budget through an appropriate secure route.\n\nCouncil tax account: SYNTHETIC-V28-SOUTHWARK. Offer reference: not recorded; offer date: not recorded.\n\nPayment shown in the offer: £250.00. Frequency: Monthly. First payment date shown: not recorded.\n\nMy own proposal for discussion is £125.00 — Monthly. This is my suggestion, not an affordability recommendation or an agreed arrangement. Please confirm whether you can accept it or what alternatives and information are needed.\n\nDebt-advice step recorded by me: Not contacted yet.\n\nPlease confirm in writing whether any recovery hold has actually been agreed, what it covers, its start/end dates and what I must do about the current notice and payments. An enquiry, adviser appointment or acknowledgement does not confirm a hold or change an existing payment requirement.\n\nExact deadline copied from my notice: 2026-12-12.\n\nRecords I can check with an adviser:\nNo evidence labels selected yet.\nNo documents or budget are attached to this draft.\n\nPlease confirm receipt and the next steps. Borough has not assessed my finances, negotiated, paid or submitted this request."
+          }
+        }
+      ],
+      "payments": []
+    }
+  }
+}

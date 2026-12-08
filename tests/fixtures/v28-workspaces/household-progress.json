@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "demo": false,
+  "council": "newham",
+  "accounts": {
+    "newham": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-newham",
+          "type": "household-progress",
+          "title": "CTR review progress — Newham",
+          "status": "Awaiting council",
+          "due": "2026-12-12",
+          "urgent": true,
+          "notes": "CTR reconsideration and appeal — resident-recorded progress only.\nAsk the council to reconsider a CTR decision\nCTR review is separate from Housing Benefit and service complaints.\nOriginal decision date: 2026-11-15. Reference: SYNTHETIC-DECISION.\nActual/planned household change date: Unknown. Staying at the address: Not confirmed.\nExact deadline copied from a notice: 2026-12-12.\nPersonal check date: 2026-12-08.\n\nNo report, appeal or payment has been sent by Borough. Requests and acknowledgements do not confirm an award, extension or recovery hold.",
+          "logs": [
+            {
+              "date": "2026-12-01",
+              "text": "I sent the council a CTR review request\nReference: SYNTHETIC-REVIEW\nSynthetic actual review request"
+            }
+          ],
+          "deadline": "2026-12-12",
+          "checkDate": "2026-12-08",
+          "dateKind": "notice",
+          "householdProgress": {
+            "version": 1,
+            "councilId": "newham",
+            "kind": "ctr-review",
+            "action": "reconsideration",
+            "discountKind": "unknown",
+            "awardStatus": "unknown",
+            "decisionDate": "2026-11-15",
+            "decisionReference": "SYNTHETIC-DECISION",
+            "noticeDeadline": "2026-12-12",
+            "changeDate": "",
+            "householdStaying": false,
+            "checkDate": "2026-12-08",
+            "notes": "",
+            "events": [
+              {
+                "id": "10000000-0000-4000-8000-000000000011",
+                "kind": "review-request",
+                "date": "2026-12-01",
+                "reference": "SYNTHETIC-REVIEW",
+                "note": "Synthetic actual review request",
+                "relatedId": ""
+              }
+            ]
+          }
+        }
+      ],
+      "payments": []
+    },
+    "southwark": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-southwark",
+          "type": "household-progress",
+          "title": "CTR review progress — Southwark",
+          "status": "Awaiting council",
+          "due": "2026-12-12",
+          "urgent": true,
+          "notes": "CTR reconsideration and appeal — resident-recorded progress only.\nAsk the council to reconsider a CTR decision\nCTR review is separate from Housing Benefit and service complaints.\nOriginal decision date: 2026-11-15. Reference: SYNTHETIC-DECISION.\nActual/planned household change date: Unknown. Staying at the address: Not confirmed.\nExact deadline copied from a notice: 2026-12-12.\nPersonal check date: 2026-12-08.\n\nNo report, appeal or payment has been sent by Borough. Requests and acknowledgements do not confirm an award, extension or recovery hold.",
+          "logs": [
+            {
+              "date": "2026-12-01",
+              "text": "I sent the council a CTR review request\nReference: SYNTHETIC-REVIEW\nSynthetic actual review request"
+            }
+          ],
+          "deadline": "2026-12-12",
+          "checkDate": "2026-12-08",
+          "dateKind": "notice",
+          "householdProgress": {
+            "version": 1,
+            "councilId": "southwark",
+            "kind": "ctr-review",
+            "action": "reconsideration",
+            "discountKind": "unknown",
+            "awardStatus": "unknown",
+            "decisionDate": "2026-11-15",
+            "decisionReference": "SYNTHETIC-DECISION",
+            "noticeDeadline": "2026-12-12",
+            "changeDate": "",
+            "householdStaying": false,
+            "checkDate": "2026-12-08",
+            "notes": "",
+            "events": [
+              {
+                "id": "10000000-0000-4000-8000-000000000012",
+                "kind": "review-request",
+                "date": "2026-12-01",
+                "reference": "SYNTHETIC-REVIEW",
+                "note": "Synthetic actual review request",
+                "relatedId": ""
+              }
+            ]
+          }
+        }
+      ],
+      "payments": []
+    }
+  }
+}

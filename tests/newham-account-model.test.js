@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {validNewhamProposal,newhamProposalToReading,capturedPdfFile} from '../dist/newham-account-model.js';
+export const now=Date.parse('2026-12-04T12:00:00Z');
+export const proposal=()=>({accountReference:'SYNTHETIC-ACCOUNT',address:'1 Synthetic Road',taxYear:'2026/2027',capturedAt:'2026-12-04T12:00:00.123Z',overall:{instalmentsDuePence:36000,currentArrearsPence:12000,outstandingPence:48000},annual:{broughtForwardPence:0,liabilitiesPence:96000,paymentsPence:48000,balancePence:48000},details:{currentYearBalancePence:48000,allYearsBalancePence:60000,arrearsPence:12000,nextPayment:{date:'2027-01-01',amountPence:12000},lastPayment:{date:'2026-11-02',amountPence:6000}},instalments:[{date:'2026-12-01',amountPence:12000},{date:'2027-01-01',amountPence:12000}],payments:[{date:'2026-11-02',description:'Synthetic receipt one',amountPence:6000},{date:'2026-11-02',description:'Synthetic receipt two',amountPence:6000}]});
+test('captured explicit fields map without conflating selected-year/all-years balances or deriving receipt allocation',()=>{
+ const p=proposal(),reading=newhamProposalToReading(p,{now});assert.equal(reading.currentYearBalancePence,48000);assert.equal(reading.allYearsBalancePence,60000);assert.equal(reading.arrearsPence,12000);assert.deepEqual(reading.lastPayment,p.details.lastPayment);assert.equal(reading.lastPayment.amountPence,6000);assert.deepEqual(reading.nextPayment,p.details.nextPayment);assert.deepEqual(reading.instalments,p.instalments);assert.equal(reading.retrievedAt,'2026-12-04T12:00:00Z');assert.equal(reading.capture.capturedAt,reading.retrievedAt);assert.equal(Object.hasOwn(reading,'payments'),false);assert.equal(Object.hasOwn(reading,'address'),false);
+});
+test('historical selected year never receives current-account payment/arrears facts and missing balances stay unknown',()=>{
+ const p=proposal();p.taxYear='2025/2026';p.annual.balancePence=null;const reading=newhamProposalToReading(p,{now});assert.equal(reading.currentYearBalancePence,null);assert.equal(reading.arrearsPence,null);assert.equal(reading.nextPayment,null);assert.equal(reading.lastPayment,null);p.details.allYearsBalancePence=null;assert.equal(newhamProposalToReading(p,{now}).allYearsBalancePence,null);
+});
+test('strict proposal validation rejects source URLs, guessed rows, stale data and wrong expected identity',()=>{
+ for(const transform of [p=>p.url='https://example.invalid/session',p=>p.details.nextPayment={date:'2027-01-01',amountPence:null},p=>p.instalments.push(p.instalments[0]),p=>p.capturedAt='2026-12-01T12:00:00Z',p=>p.annual.balancePence='120.00',p=>p.taxYear='2026/2028']){const p=proposal();transform(p);assert.equal(validNewhamProposal(p,now),false);}assert.throws(()=>newhamProposalToReading(proposal(),{now,expectedAccountReference:'OTHER'}));assert.throws(()=>newhamProposalToReading(proposal(),{now,expectedTaxYear:'2025/2026'}));
+});
+test('PDF decoder accepts only bounded canonical signature-checked PDF bytes and never a source URL',async()=>{
+ const b64=btoa('%PDF-1.7\nSynthetic bill');const file=capturedPdfFile(b64);assert.equal(file.type,'application/pdf');assert.equal(file.name,'newham-captured-bill.pdf');assert.equal(await file.text(),'%PDF-1.7\nSynthetic bill');for(const bad of [btoa('<html>Login</html>'),b64+'=',b64+'\n','https://example.invalid/bill','A'.repeat(13981020)])assert.throws(()=>capturedPdfFile(bad));
+});

@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "demo": false,
+  "council": "newham",
+  "accounts": {
+    "newham": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-newham",
+          "type": "bill-history",
+          "title": "Compare provisional and revised council bills",
+          "status": "Needs you",
+          "due": "2026-12-08",
+          "urgent": false,
+          "notes": "Council bill history — SYNTHETIC-V28-NEWHAM · 2026/2027\nCouncil provisional bill · 2026-11-01 · £1200.00 · Band not recorded · SYNTHETIC-PROVISIONAL\nCouncil final bill · 2026-12-01 · £1000.00 · Band C · SYNTHETIC-FINAL\nPrinted bill totals are not added together or treated as today’s outstanding balance. No payment or council correction has been made.",
+          "logs": [],
+          "checkDate": "2026-12-08",
+          "dateKind": "check",
+          "billHistory": {
+            "version": 1,
+            "councilId": "newham",
+            "accountReference": "SYNTHETIC-V28-NEWHAM",
+            "taxYear": "2026/2027",
+            "entries": [
+              {
+                "id": "10000000-0000-4000-8000-000000000007",
+                "kind": "provisional",
+                "issueDate": "2026-11-01",
+                "amountPence": 120000,
+                "reference": "SYNTHETIC-PROVISIONAL",
+                "band": "",
+                "replacesId": ""
+              },
+              {
+                "id": "10000000-0000-4000-8000-000000000008",
+                "kind": "final",
+                "issueDate": "2026-12-01",
+                "amountPence": 100000,
+                "reference": "SYNTHETIC-FINAL",
+                "band": "C",
+                "replacesId": "10000000-0000-4000-8000-000000000007"
+              }
+            ],
+            "reviewedThrough": ""
+          }
+        }
+      ],
+      "payments": []
+    },
+    "southwark": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-southwark",
+          "type": "bill-history",
+          "title": "Compare provisional and revised council bills",
+          "status": "Needs you",
+          "due": "2026-12-08",
+          "urgent": false,
+          "notes": "Council bill history — SYNTHETIC-V28-SOUTHWARK · 2026/2027\nCouncil provisional bill · 2026-11-01 · £1200.00 · Band not recorded · SYNTHETIC-PROVISIONAL\nCouncil final bill · 2026-12-01 · £1000.00 · Band C · SYNTHETIC-FINAL\nPrinted bill totals are not added together or treated as today’s outstanding balance. No payment or council correction has been made.",
+          "logs": [],
+          "checkDate": "2026-12-08",
+          "dateKind": "check",
+          "billHistory": {
+            "version": 1,
+            "councilId": "southwark",
+            "accountReference": "SYNTHETIC-V28-SOUTHWARK",
+            "taxYear": "2026/2027",
+            "entries": [
+              {
+                "id": "10000000-0000-4000-8000-000000000009",
+                "kind": "provisional",
+                "issueDate": "2026-11-01",
+                "amountPence": 120000,
+                "reference": "SYNTHETIC-PROVISIONAL",
+                "band": "",
+                "replacesId": ""
+              },
+              {
+                "id": "10000000-0000-4000-8000-000000000010",
+                "kind": "final",
+                "issueDate": "2026-12-01",
+                "amountPence": 100000,
+                "reference": "SYNTHETIC-FINAL",
+                "band": "C",
+                "replacesId": "10000000-0000-4000-8000-000000000009"
+              }
+            ],
+            "reviewedThrough": ""
+          }
+        }
+      ],
+      "payments": []
+    }
+  }
+}

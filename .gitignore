@@ -1,0 +1,12 @@
+node_modules/
+qa/
+production/verification/
+*.tgz
+.DS_Store
+
+.env
+.env.local
+dist/server/
+dist/.openai/
+
+dist/borough-extension.zip

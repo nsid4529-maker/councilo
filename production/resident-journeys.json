@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "scope": ["newham", "southwark"],
+  "data": "synthetic only",
+  "viewports": {"desktop": {"width": 1280, "height": 900}, "phone": {"width": 390, "height": 844}},
+  "journeys": [
+    {"id": "missed-move-out", "councils": ["newham"], "outcome": "Prepare a correction and hold-request draft for an unreported old move without claiming that recovery stopped.", "assertions": ["Old address, move date and referral are retained", "No report or hold is invented", "Reviewed preparation can be saved"]},
+    {"id": "between-councils", "councils": ["newham", "southwark"], "outcome": "A mover sees separate old- and new-council steps with their supplied moving date.", "assertions": ["Old and new councils appear", "Moving date is preserved on the plan", "At most five plan steps"]},
+    {"id": "summons", "councils": ["southwark"], "outcome": "A summons route explains the hearing stage and offers actionable payment/advice routes without inventing a deadline.", "assertions": ["Selected summons stage changes the plan", "Printed date is shown as supplied", "No payment, submission or recovery hold is claimed"]},
+    {"id": "student-description", "councils": ["newham"], "outcome": "An explicit full-time-student household description avoids repeated resolved questions, while ambiguous student status stays unknown.", "assertions": ["Student status is not guessed from an ambiguous description", "Explicit adult and full-time student facts inferred", "Resolved questions hidden", "Student guidance appears in the plan"]},
+    {"id": "missing-payment", "councils": ["southwark"], "outcome": "A resident prepares a missing-payment enquiry using their receipt facts.", "assertions": ["Date, amount and reference retained", "Draft remains unsent", "Council handoff shown"]},
+    {"id": "newham-pdf-letter", "councils": ["newham"], "outcome": "A real synthetic PDF imports reviewed facts into a bill comparison and usable unsent letter.", "assertions": ["Real file input and PDF parser used", "Review required before copying", "Fixture £1800 charge minus published £1728.20 produces £71.80 discrepancy", "Letter includes account and comparison facts"]},
+    {"id": "southwark-pdf", "councils": ["southwark"], "outcome": "A Southwark PDF is compared against Southwark's published band/date calculation.", "assertions": ["Real PDF facts imported", "Council selection remains Southwark", "Comparison result is visible and has no parsing error"]},
+    {"id": "refund-preparation", "councils": ["newham"], "outcome": "Save a reviewed credit enquiry without recording a refund as requested or received.", "assertions": ["Credit/source/account facts retained", "Preparation stays unsent", "No bank details requested"]},
+    {"id": "return-and-download", "councils": ["newham"], "outcome": "A plan survives refresh and browser Back, and downloads as an actual readable PDF.", "assertions": ["Plan survives refresh", "Browser Back stays in the journey", "Downloaded file has PDF structure and plan text"]},
+    {"id": "unsaved-case", "councils": ["southwark"], "outcome": "Closing an edited case warns before discarding and account navigation survives refresh.", "assertions": ["Escape prompts before losing notes", "Cancelling preserves the note", "Account tab remains selected after refresh"]}
+  ],
+  "limits": ["Headless Chromium desktop and emulated narrow viewport are not real-device testing", "Local demo identity and storage are synthetic; this never clears hosted T8", "Missing browser or failed assertions must be blocked/failed, never skipped-as-passed", "Council links are inspected but never followed or submitted"]
+}

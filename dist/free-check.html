@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'none'; style-src 'self'; img-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Councilo — Check a council tax problem</title>
+<link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./free-check.css">
+</head>
+<body class="free-check-page">
+<a class="skip-link" href="#free-main">Skip to the free check</a>
+<header class="resident-header">
+<a href="/" class="resident-logo" aria-label="Councilo home"><span class="resident-logo-mark" aria-hidden="true"><span></span><i></i></span>Councilo</a>
+<div class="resident-header-actions">
+<label class="resident-helper-toggle"><input id="resident-helper" type="checkbox" aria-label="I'm helping someone else">Helper</label>
+<label class="resident-language-label" for="resident-language">Language / ভাষা</label>
+<select id="resident-language" aria-label="Language / ভাষা"><option value="en">English</option><option value="bn">বাংলা</option></select>
+</div>
+</header>
+<main id="free-main" class="juice-container" tabindex="-1">
+<p id="language-note" class="form-hint" hidden></p>
+<aside id="device-plan-banner" hidden><p id="device-plan-message" role="status"></p><button id="forget-device" class="button secondary" type="button">Forget this device</button></aside>
+<section id="resident-journey" class="resident-flow" aria-labelledby="moment-title">
+<button id="resident-back" class="button secondary" type="button" hidden>Back</button>
+<p id="matched-council" class="form-hint" hidden></p>
+<section id="moment-screen" class="resident-front">
+<section class="resident-urgent-card" aria-label="Urgent help">
+<div><strong>Court date or bailiffs?</strong><span>Find independent advice</span></div>
+<button id="moment-urgent" class="button" type="button">Get help now</button>
+</section>
+<section class="resident-front-intro">
+<div class="resident-badges"><span>Not a government service</span><span>Newham</span><span>Southwark</span></div>
+<h1>Free council tax help</h1><p>No account required.</p>
+</section>
+<section aria-labelledby="moment-title">
+<div class="resident-section-label"><h2 id="moment-title" tabindex="-1">What's happening?</h2><span>Tap your situation</span></div>
+<div id="moment-options" class="resident-options"></div>
+</section>
+<section class="resident-tools-panel" aria-label="Find help with your problem">
+<button id="open-bill-check" class="resident-tool-row featured" type="button">Compare my bill<span aria-hidden="true">→</span></button>
+<button id="open-payment-tool" class="resident-tool-row" type="button">A payment is missing<span aria-hidden="true">→</span></button>
+<button id="open-band-tool" class="resident-tool-row" type="button">My band looks wrong<span aria-hidden="true">→</span></button>
+<button id="open-complaint-tool" class="resident-tool-row" type="button">Make a complaint<span aria-hidden="true">→</span></button>
+<button id="open-property-tool" class="resident-tool-row" type="button">Empty home or who should pay<span aria-hidden="true">→</span></button>
+<button id="open-disability-tool" class="resident-tool-row" type="button">Disability-related reductions<span aria-hidden="true">→</span></button>
+<button id="open-message-tool" class="resident-tool-row" type="button">Check a suspicious message<span aria-hidden="true">→</span></button>
+</section>
+<div class="resident-start-extras">
+<button id="open-specialist-tools" class="text-link" type="button">All problem tools, including support after a death</button>
+<button id="open-advanced" class="text-link" type="button">Open a saved case or draft a letter</button>
+<details><summary>Keeping your answers and other councils</summary>
+<p id="session-progress-note" class="form-hint">When browser storage is available, plan answers stay in this tab for up to 24 hours, including after a refresh. Start again clears them.</p>
+<p class="form-hint">Checked guidance for Newham and Southwark. Elsewhere or unsure? We can point you to help.</p>
+</details>
+</div>
+</section>
+<section id="council-screen" hidden>
+<h2 id="postcode-title" tabindex="-1">What's the postcode?</h2>
+<p id="postcode-context"></p>
+<form id="postcode-form" autocomplete="off">
+<label for="resident-postcode">Postcode — used only in this tab</label>
+<input id="resident-postcode" maxlength="12" type="text" autocapitalize="characters" spellcheck="false">
+<button class="button primary" type="submit">Find the council</button>
+</form>
+<button id="skip-postcode" class="button secondary" type="button">Choose the council myself / postcode unknown</button>
+<p id="postcode-status" role="status"></p>
+<div id="council-options" class="resident-options" hidden></div>
+</section>
+<section id="context-screen" hidden>
+<h2 id="context-title" tabindex="-1">A little more about this</h2>
+<form id="context-form" autocomplete="off">
+<div id="moving-context" hidden>
+<label for="move-date">Moving date, if known (optional)</label><input id="move-date" type="date">
+<label for="old-address">Address you are leaving or left (optional)</label>
+<textarea id="old-address" rows="2" maxlength="300" placeholder="Old property address"></textarea>
+<label for="previous-council">Council for that old home, if known</label>
+<select id="previous-council"><option value="">Not sure</option><option value="newham">Newham</option>
+<option value="southwark">Southwark</option><option value="other">Another council</option></select>
+<p class="form-hint">The address and date stay only in this open page. They are not kept through a refresh. Moving and tenancy dates may differ.</p>
+</div>
+<div id="chase-context" hidden>
+<label for="chase-stage">What have you received?</label>
+<select id="chase-stage"><option value="unknown">Not sure</option><option value="reminder">A reminder</option>
+<option value="final">A final notice</option><option value="summons">A court summons</option>
+<option value="enforcement">An enforcement or bailiff notice</option></select>
+<label for="printed-deadline">A date printed on the notice (optional)</label><input id="printed-deadline" type="date">
+<p class="form-hint">Copy the date exactly. Councilo does not calculate a deadline or decide what this date means. It is not kept through a refresh.</p>
+</div>
+<div id="change-context" hidden>
+<label for="change-kind">What changed?</label>
+<select id="change-kind"><option value="other">Something else / not sure</option><option value="flatmate-left">A flatmate left</option>
+<option value="flatmate-joined">A flatmate joined</option><option value="student">Someone's student status changed</option>
+<option value="income">My income changed</option></select>
+</div>
+<div id="care-context" hidden>
+<label for="care-kind">Which situation do you need help with?</label>
+<select id="care-kind"><option value="unknown">Not sure</option><option value="bereavement">Someone has died</option>
+<option value="care">Someone needs care</option></select>
+</div>
+<button class="button primary" type="submit">Continue</button>
+</form>
+</section>
+<section id="household-screen" hidden>
+<h2 id="household-title" tabindex="-1">Who lives there?</h2>
+<p id="household-current" class="form-hint"></p>
+<p>Count people aged 18 or over. Choose “Not sure” if it is complicated.</p>
+<div id="household-options" class="resident-options"></div>
+<button id="open-care-leaver-tool" class="button secondary" type="button">I left care — check support</button>
+<details id="household-own-words">
+<summary>None of these fit? Describe your household</summary>
+<form id="household-description-form" autocomplete="off">
+<label for="household-description">Who lives there, in your own words?</label>
+<textarea id="household-description" rows="3" maxlength="500" required aria-describedby="household-description-note"
+placeholder="For example: I live with three other adults who work full time"></textarea>
+<p id="household-description-note" class="form-hint">Keep names and account numbers out. This stays in this tab and is not included in downloads or return links.</p>
+<p>We’ll pick out the household details from your description and only ask about anything unclear.</p>
+<p id="household-inference-summary" role="status"></p>
+<button id="household-edit-inference" class="text-link" type="button" hidden>Change these details</button>
+<div id="household-adult-question" hidden>
+<label for="household-adult-count">How many adults aged 18 or over live there, including you (or the person you are helping)?</label>
+<select id="household-adult-count" required disabled>
+<option value="">Choose</option><option value="one">One</option><option value="multiple">Two or more</option><option value="unknown">Not sure</option>
+</select>
+</div>
+<div id="household-student-question" hidden>
+<label for="household-student-status">Are any of those adults full-time students?</label>
+<select id="household-student-status" required disabled>
+<option value="">Choose</option><option value="none">None</option><option value="all">All</option>
+<option value="some">Some, but not all</option><option value="unknown">Not sure</option>
+</select>
+</div>
+<button class="button secondary" type="submit">Use my description</button>
+</form>
+</details>
+</section>
+<section id="money-screen" hidden>
+<h2 id="money-title" tabindex="-1">Is money tight?</h2>
+<p id="money-current" class="form-hint"></p>
+<p id="money-household-summary" class="form-hint"></p>
+<p>This helps us include Council Tax Reduction. It is not an eligibility decision.</p>
+<div id="money-options" class="resident-options"></div>
+</section>
+<section id="plan-screen" hidden>
+<h2 id="resident-plan-title" tabindex="-1">What to do next</h2>
+<p id="resident-plan-context"></p>
+<p id="plan-entered-dates" class="form-hint" hidden></p>
+<p id="plan-household-description" class="form-hint" hidden></p>
+<p id="plan-old-address" class="form-hint" hidden></p>
+<ol id="resident-plan-steps" class="resident-plan-steps"></ol>
+<aside id="resident-related" class="resident-related" hidden></aside>
+<p class="form-hint">Nothing submitted. Check the council's answer before changing payments.</p>
+<details id="plan-explanation"><summary>Why these steps? Sources and limits</summary>
+<p>We chose these steps from your situation, household and council answers. They are suggestions, not a decision on your bill.</p>
+<p id="plan-freshness"></p><ul id="plan-caveats"></ul><ul id="plan-sources"></ul>
+</details>
+<details id="plan-return-options"><summary>Save this plan or add a reminder</summary>
+<h3>Keep this case on this device</h3>
+<label class="checkbox-field"><input id="remember-device" type="checkbox">Save my plan answers, dates and completed steps on this device until I choose Forget this device.</label>
+<p>Optional. This can reveal your household or financial situation. Anyone using this browser could see this plan. It is not encrypted or sent to a server. Names, addresses, bill figures, letters, documents and typed descriptions are not saved. Avoid this on a shared device.</p>
+<p id="device-save-status" role="status"></p>
+<h3>Keep these steps</h3>
+<p>Download a PDF of the steps and links shown above. Your old address and typed description are not included. Keep the file private.</p>
+<button id="download-plan-pdf" class="button primary" type="button">Download my plan (PDF)</button>
+<h3>Remember a date</h3>
+<label for="plan-calendar-date">A date you want to remember (optional)</label><input id="plan-calendar-date" type="date">
+<button id="download-plan-calendar" class="button secondary" type="button">Add this date to my calendar (.ics)</button>
+<p>Open the downloaded file in your calendar and choose a reminder there. Councilo does not schedule notifications or guess deadlines.</p>
+<p>Your calendar provider may sync imported dates.</p>
+<h3>Run this check again later</h3>
+<p>This link remembers only the topic and council. It does not save your answers or this plan; download the plan above to keep these steps.</p>
+<label for="plan-return-link">Link to reopen the questions</label><input id="plan-return-link" type="url" readonly>
+<div class="button-row"><button id="copy-plan-link" class="button secondary" type="button">Copy the check link</button>
+<a id="email-plan-link" class="button secondary">Email myself the check link</a></div>
+<p>Your email app opens a draft. You choose whether to send it. Councilo sends nothing.</p>
+<p id="plan-return-status" role="status"></p>
+</details>
+</section>
+<p id="resident-error" role="alert"></p>
+<button id="resident-restart" class="text-link" type="button" hidden>Start again</button>
+</section>
+<section id="specialist-tools-screen" lang="en-GB" class="resident-flow" hidden></section>
+<section id="bill-check-screen" lang="en-GB" class="resident-flow" aria-labelledby="bill-check-title" hidden>
+<button id="bill-check-back" class="button secondary" type="button">Back</button>
+<h2 id="bill-check-title" tabindex="-1">Compare your bill</h2>
+<p>See how the amount on your bill compares with the council’s published rate for your band and dates. No account or upload needed.</p>
+<p class="form-hint">These bill figures stay in this open page. They are not sent, saved through refresh, or included in return links.</p>
+<div id="bill-import-controls"></div>
+<form id="bill-check-form" autocomplete="off">
+<label for="bill-council">Council on the bill</label>
+<select id="bill-council" required><option value="">Choose</option><option value="newham">Newham</option><option value="southwark">Southwark</option></select>
+<label for="bill-year">Tax year on the bill</label><select id="bill-year" required><option value="">Choose council first</option></select>
+<label for="bill-band">Property band on the bill</label>
+<select id="bill-band" required><option value="">Choose</option><option>A</option><option>B</option><option>C</option><option>D</option>
+<option>E</option><option>F</option><option>G</option><option>H</option></select>
+<label for="bill-charge">Amount charged on your bill for these dates (£)</label>
+<input id="bill-charge" type="text" inputmode="decimal" maxlength="20" required placeholder="For example 1728.20" aria-describedby="bill-charge-note">
+<p id="bill-charge-note" class="form-hint">Copy the Council Tax charge for the dates below. Do not use a monthly instalment or the remaining balance.</p>
+<label for="bill-from">First day charged (included)</label><input id="bill-from" type="date" required>
+<label for="bill-to">Last day charged (included)</label><input id="bill-to" type="date" required>
+<label for="bill-adjustment">Discount already included in that charge</label>
+<select id="bill-adjustment" required><option value="unknown">Not sure / discount for only part of the period / other discounts or reductions</option>
+<option value="none">No discount or reduction</option><option value="single-person">25% single-person discount for the whole billed period</option></select>
+<label class="checkbox-field"><input id="bill-scope" type="checkbox" required>
+This is the charge for these dates only, with no arrears, payments, credits, court costs, premiums or other reductions included.</label>
+<details><summary>Explore a different period or a possible discount</summary>
+<p>These are separate illustrations. Moving out does not itself establish when liability ended.</p>
+<label for="bill-proposed-from">Alternative first day to ask the council to check (optional)</label><input id="bill-proposed-from" type="date">
+<label for="bill-proposed-to">Alternative last day (optional)</label><input id="bill-proposed-to" type="date">
+<label class="checkbox-field"><input id="bill-single-scenario" type="checkbox">Show a possible 25% single-person discount for the original bill period.</label>
+<p class="form-hint">Use this illustration only if that discount is not already included. Councilo does not decide who is eligible.</p>
+</details>
+<button class="button primary" type="submit">Compare these figures</button>
+<p id="bill-check-error" role="alert"></p>
+</form>
+<div id="bill-council-actions"><p>Choose a council to see its discount and contact routes, even if you do not have your bill.</p></div>
+<section id="bill-check-result" aria-live="polite" hidden>
+<h3 id="bill-result-title" tabindex="-1"></h3><div id="bill-result-lines"></div>
+<p id="bill-result-source"></p>
+<details><summary>Copy the facts to ask your council</summary>
+<label for="bill-query">Your comparison — not sent</label><textarea id="bill-query" rows="7" readonly></textarea>
+<button id="bill-copy-query" class="button secondary" type="button">Copy these facts</button><p id="bill-copy-status" role="status"></p>
+</details>
+<div id="bill-letter-controls"></div>
+<p>This comparison does not establish an overpayment, refund or entitlement. Keep following your current bill while the council checks.</p>
+</section>
+</section>
+<section id="legacy-check" lang="en-GB" class="resident-flow" hidden>
+<button id="return-to-plan" class="button secondary" type="button">Back to the plan</button>
+<p id="helper-letter-note" class="form-hint" hidden>Help the resident check this draft. Helping does not give permission to act for them.</p>
+<p id="letter-progress" class="juice-eyebrow" role="status">STEP 1 OF 3 · YOUR ANSWERS</p>
+<details id="urgent-help" class="card">
+<summary>Court or enforcement date coming up? Get human help now</summary>
+<h2 id="urgent-title" tabindex="-1">Court or enforcement date coming up?</h2>
+<p>Ask a person for help now, before spending time on a draft. Have your notice and the date printed on it ready.</p>
+<p>A Councilo letter does not pause recovery, change a hearing or extend a deadline. Check the notice with an adviser or the council.</p>
+<div id="urgent-links" class="button-row"></div>
+<p><a href="#human-help">See local advice and council contacts</a>. Check opening times; an appointment or same-day help is not guaranteed.</p>
+<details><summary>Keep the date on my notice visible while I work</summary>
+<label class="field" for="notice-date">Date printed on my notice (optional — copy it exactly)</label>
+<input id="notice-date" type="date" aria-describedby="notice-date-note">
+<p id="notice-date-note">This stays in this tab only and is not included in a saved case. Councilo does not calculate a deadline from it.</p>
+<p id="notice-date-status" role="status"></p>
+</details>
+<details id="bengali-help">
+<summary lang="bn">জরুরি সাহায্য — বাংলা সারাংশ</summary>
+<div lang="bn">
+<p>আদালতের তারিখ কাছে? এখনই একজন পরামর্শদাতার সাহায্য নিন।</p>
+<p>নোটিশটি কাছে রাখুন। নোটিশে লেখা তারিখটি দেখুন। Councilo-এ চিঠি তৈরি করলে কাউন্সিলের ব্যবস্থা বা সময়সীমা থেমে যায় না।</p>
+<p>বাংলায় কথা বলার জন্য দোভাষী পাওয়া যাবে কি না জিজ্ঞেস করুন। দোভাষী বা একই দিনে সাহায্য পাওয়ার নিশ্চয়তা নেই।</p>
+<p><a id="bengali-advice-call">National Debtline-এ ফোন করুন</a> · <a href="#human-help">স্থানীয় সাহায্য দেখুন</a></p>
+<p>এটি শুধু জরুরি সাহায্যের বাংলা সারাংশ। প্রশ্ন ও চিঠি ইংরেজিতে আছে; পুরো অ্যাপ অনুবাদ করা হয়নি।</p>
+</div>
+<p>Bengali urgent-help summary only. Questions and letters remain in English. Ask whether an interpreter is available; it is not guaranteed.</p>
+</details>
+<p class="form-hint">You can use these text routes without uploading a bill. The PDF reader loads only if you choose a PDF.</p>
+</details>
+<form id="free-form" autocomplete="off">
+<section id="letter-questions-screen" aria-labelledby="check-title">
+<h1 id="check-title" tabindex="-1">Prepare your letter</h1>
+<p>Two questions about the problem, then your details. Nothing is sent or saved automatically.</p>
+<p id="entry-status" role="status"></p>
+<label class="field" for="free-council">Which council is this about?</label>
+<select id="free-council" required><option value="">Choose your council</option><option value="newham">Newham</option><option value="southwark">Southwark</option></select>
+<label class="field" for="free-topic">What do you need help with?</label>
+<select id="free-topic" required><option value="">Choose a problem</option></select>
+<div id="free-questions"></div>
+<p class="form-hint">Leave anything uncertain blank. We will show what is missing before you can use the letter.</p>
+<button class="button primary" type="submit">Continue to my details</button>
+</section>
+<section id="letter-details-screen" aria-labelledby="letter-details-title" hidden>
+<button id="letter-details-back" class="button secondary" type="button">Back to my answers</button>
+<h2 id="letter-details-title" tabindex="-1">Who is the letter from?</h2>
+<p>Add your name and either your account reference or the property address and postcode. You can preview a letter with missing details.</p>
+<p class="form-hint">These details stay in this tab and your draft. Do not add passwords, bank details or health evidence.</p>
+<div class="form-grid" id="contact-fields"></div>
+<details id="contact-section"><summary>Fill details from a bill on this device (optional)</summary>
+<label class="field">Read a text PDF bill locally<input type="file" id="local-bill" accept="application/pdf,.pdf"></label>
+<p class="form-hint">No upload or redaction required here. Text PDFs only, up to 12 MB and 10 pages. Scans and photos need manual entry.</p>
+<p id="bill-status" role="status"></p><div id="bill-proposals"></div>
+</details>
+<button class="button primary" id="update-letter" type="button">Show my letter</button>
+</section>
+</form>
+<p id="free-error" role="alert" tabindex="-1"></p>
+<section id="free-result" class="card" hidden aria-labelledby="result-title">
+<button id="letter-edit-answers" class="button secondary" type="button">Edit my answers</button>
+<h2 id="result-title" tabindex="-1"></h2>
+<p id="result-summary"></p>
+<p id="letter-incomplete" class="notice warning" role="status" hidden></p>
+<section aria-labelledby="letter-delivery-title">
+<h3 id="letter-delivery-title">Where to send it</h3>
+<div id="letter-delivery"></div>
+<p class="form-hint">You choose when to send it. Councilo does not submit letters.</p>
+</section>
+<h3>My letter — not sent</h3>
+<p>Edit the wording, check the facts and remove anything that does not apply.</p>
+<label class="field" for="free-draft">Letter for my review</label>
+<textarea id="free-draft" rows="12" maxlength="12000" spellcheck="false"></textarea>
+<label class="checkbox-field"><input type="checkbox" id="draft-reviewed">I checked this letter and its facts. Nothing has been sent or agreed.</label>
+<div class="button-row"><button id="download-letter" class="button primary" type="button">Download my letter</button><button id="copy-letter" class="button secondary" type="button">Copy my letter</button></div>
+<p class="form-hint">Your downloaded letter is an ordinary text file containing the details you included. Keep it private and choose yourself how to send it.</p>
+<p id="letter-status" role="status"></p>
+
+<details><summary>Next steps and checked guidance</summary>
+<p id="result-estimate"></p><ol id="result-steps"></ol>
+<p id="source-status"></p><ul id="source-links"></ul>
+</details>
+<details><summary>Keep this case for later — no account needed</summary>
+<p>Download an encrypted case file. Choose a passphrase of at least 12 characters. You will need both the file and passphrase to reopen it.</p>
+<p>We do not receive the file or the passphrase and cannot recover either. No automatic saving or device tracking.</p>
+<label class="field">New file passphrase<input type="password" id="save-passphrase" autocomplete="new-password" minlength="12" maxlength="256"></label>
+<label class="field">Confirm file passphrase<input type="password" id="save-confirm" autocomplete="new-password" minlength="12" maxlength="256"></label>
+<label class="checkbox-field"><input type="checkbox" id="save-consent">Save a copy of these answers and this draft in an encrypted file on my device.</label>
+<button class="button secondary" id="save-case" type="button">Download encrypted case file</button><p id="save-status" role="status"></p>
+</details>
+</section>
+<details id="resume-section"><summary>Open a case I saved on this device</summary>
+<p>Choose your encrypted Councilo case file and enter its passphrase. The file stays on this device.</p>
+<label class="field">Encrypted case file<input id="resume-file" type="file" accept=".json,application/json"></label>
+<label class="field">File passphrase<input id="resume-passphrase" type="password" autocomplete="off" maxlength="256"></label>
+<button id="resume-case" type="button" class="button secondary">Open my case file</button>
+<p id="resume-status" role="status"></p>
+</details>
+<details><summary>Keep a direct link to the 12-payment letter</summary>
+<p><a id="instalments-entry" href="./free-check.html?topic=instalments#check-title">Open the 12-payment request letter</a></p>
+<p>This link contains only the problem and, if chosen, the council. It never includes your answers or account number.</p>
+<label class="field" for="instalments-link">Direct link</label>
+<input id="instalments-link" type="url" readonly>
+<button id="copy-instalments-link" class="button secondary" type="button">Copy direct link</button>
+<p id="entry-copy-status" role="status"></p>
+</details>
+<details id="human-help" class="card"><summary>Need a person? Advice and council contacts</summary>
+<p>If you have a summons, enforcement letter or are dealing with a death, you can ask for human help now.</p>
+<p>Keep the notice and its dates to hand. A Councilo draft does not pause council action.</p>
+<label class="field">Help I need<select id="help-kind"><option value="debt">Council tax or debt advice</option><option value="bereavement">Support after a death</option></select></label>
+<div id="advice-links"></div>
+<p class="form-hint">These services are not Councilo partners; council contacts are labelled separately. Councilo has no staffed phone line and cannot promise an appointment.</p>
+</details>
+
+<details id="privacy" class="card">
+<summary>Your privacy and clearing this tab</summary>
+<p>This free check runs in your browser. No ChatGPT account, AI upload or server storage is used. Plan answers use this tab’s session storage for up to 24 hours. Names, account references, letters, postcodes and typed descriptions are not saved automatically.</p>
+<details><summary>Privacy details and limits</summary>
+<p>The app can read answers while you use it. The encrypted download protects the saved file; it cannot protect an unlocked device, browser extensions or malicious changes to the app. An adviser should assess these limits against their own policies.</p>
+<p>Opening this website still involves ordinary hosting traffic. We have not added analytics. Default tab answers expire after 24 hours; closing a tab may clear them sooner. An explicitly device-saved plan survives closing the tab until Forget this device or Start again removes it. Opening advice links leaves Councilo and uses the destination's privacy policy.</p>
+<p>Older Councilo workspaces use a different server-storage system whose operator can decrypt saved data. They are not part of this device-only check.</p>
+</details>
+<div class="button-row"><button class="button secondary" id="clear-case" type="button">Clear this letter</button></div>
+</details>
+<details class="card"><summary>Other tools and existing workspaces</summary>
+<p>You can use these steps and letters without an account. Account tools are only offered when sign-in is available on this installation.</p>
+<p id="workspace-availability" role="status">Account access is not available here right now. You can keep using the free check and download your steps or letter.</p>
+<a id="existing-workspace-link" href="./index.html" class="button secondary" hidden>Open my account</a>
+<p class="form-hint">Account storage requires its own consent. No plan answer is sent to an account automatically.</p>
+</details>
+<noscript><p class="notice warning">Enable JavaScript for the local check. You can also contact National Debtline on 0808 808 4000.</p></noscript>
+</section>
+<noscript><p>JavaScript is needed for the plan. Find your council at <a href="https://www.gov.uk/find-local-council">GOV.UK</a>,
+or call National Debtline on <a href="tel:08088084000">0808 808 4000</a>.</p></noscript>
+</main>
+<footer class="resident-footer">
+<nav aria-label="Help and privacy"><a href="./about.html">About</a><a href="#privacy">Privacy</a>
+<a id="urgent-help-link" href="#urgent-help">Urgent help</a><a id="bengali-help-link" href="#bengali-help" lang="bn">বাংলা সহায়তা</a></nav>
+<span>Independent local prototype</span>
+</footer>
+<script type="module" src="./resident-entry.js"></script>
+</body>
+</html>

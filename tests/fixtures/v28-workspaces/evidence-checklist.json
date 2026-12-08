@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "demo": false,
+  "council": "newham",
+  "accounts": {
+    "newham": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-newham",
+          "type": "evidence-checklist",
+          "title": "Student certificate requests",
+          "status": "Needs you",
+          "due": "2026-12-12",
+          "urgent": false,
+          "notes": "Resident-recorded checklist only. No evidence was uploaded or sent by Borough; acknowledgement does not confirm a discount award.",
+          "logs": [
+            {
+              "date": "2026-12-01",
+              "text": "I requested this from the issuer — Student A. Reference: SYNTHETIC-REQUEST."
+            },
+            {
+              "date": "2026-12-01",
+              "text": "I received this item — Student A. Reference: SYNTHETIC-RECEIPT."
+            }
+          ],
+          "deadline": "2026-12-12",
+          "checkDate": "2026-12-08",
+          "dateKind": "notice",
+          "evidenceChecklist": {
+            "version": 1,
+            "councilId": "newham",
+            "kind": "student-certificates",
+            "requestDate": "2026-12-01",
+            "requestReference": "",
+            "noticeDeadline": "2026-12-12",
+            "checkDate": "2026-12-08",
+            "items": [
+              {
+                "id": "10000000-0000-4000-8000-000000000025",
+                "label": "Student certificate",
+                "studentAlias": "A"
+              }
+            ],
+            "events": [
+              {
+                "id": "10000000-0000-4000-8000-000000000026",
+                "kind": "request-sent",
+                "itemId": "10000000-0000-4000-8000-000000000025",
+                "date": "2026-12-01",
+                "reference": "SYNTHETIC-REQUEST",
+                "relatedId": "",
+                "note": ""
+              },
+              {
+                "id": "10000000-0000-4000-8000-000000000027",
+                "kind": "received",
+                "itemId": "10000000-0000-4000-8000-000000000025",
+                "date": "2026-12-01",
+                "reference": "SYNTHETIC-RECEIPT",
+                "relatedId": "",
+                "note": ""
+              }
+            ]
+          }
+        }
+      ],
+      "payments": []
+    },
+    "southwark": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-southwark",
+          "type": "evidence-checklist",
+          "title": "Student certificate requests",
+          "status": "Needs you",
+          "due": "2026-12-12",
+          "urgent": false,
+          "notes": "Resident-recorded checklist only. No evidence was uploaded or sent by Borough; acknowledgement does not confirm a discount award.",
+          "logs": [
+            {
+              "date": "2026-12-01",
+              "text": "I requested this from the issuer — Student A. Reference: SYNTHETIC-REQUEST."
+            },
+            {
+              "date": "2026-12-01",
+              "text": "I received this item — Student A. Reference: SYNTHETIC-RECEIPT."
+            }
+          ],
+          "deadline": "2026-12-12",
+          "checkDate": "2026-12-08",
+          "dateKind": "notice",
+          "evidenceChecklist": {
+            "version": 1,
+            "councilId": "southwark",
+            "kind": "student-certificates",
+            "requestDate": "2026-12-01",
+            "requestReference": "",
+            "noticeDeadline": "2026-12-12",
+            "checkDate": "2026-12-08",
+            "items": [
+              {
+                "id": "10000000-0000-4000-8000-000000000028",
+                "label": "Student certificate",
+                "studentAlias": "A"
+              }
+            ],
+            "events": [
+              {
+                "id": "10000000-0000-4000-8000-000000000029",
+                "kind": "request-sent",
+                "itemId": "10000000-0000-4000-8000-000000000028",
+                "date": "2026-12-01",
+                "reference": "SYNTHETIC-REQUEST",
+                "relatedId": "",
+                "note": ""
+              },
+              {
+                "id": "10000000-0000-4000-8000-000000000030",
+                "kind": "received",
+                "itemId": "10000000-0000-4000-8000-000000000028",
+                "date": "2026-12-01",
+                "reference": "SYNTHETIC-RECEIPT",
+                "relatedId": "",
+                "note": ""
+              }
+            ]
+          }
+        }
+      ],
+      "payments": []
+    }
+  }
+}

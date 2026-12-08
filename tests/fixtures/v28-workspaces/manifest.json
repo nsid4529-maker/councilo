@@ -1,0 +1,161 @@
+{
+  "revision": "ba4fc9bf6e2142a7762c0f0cfcb5ea818f20bc5f",
+  "createdOn": "2026-12-06",
+  "data": "synthetic-only",
+  "method": "Static JSON generated using the pinned v28 module constructors named per fixture, then accepted by both pinned v28 workspace and unchanged-transition validators. No live or resident data.",
+  "sources": {
+    "dist/affordability-model.js": "527dcbc39ad50c9805372269879e939210876e0e93f7e7a4eb19ddc2286f5530",
+    "dist/arrears-timeline.js": "ffe4b62cc16011f3f9b22522a9680aad9c5489cf0373c67b444a40763654a228",
+    "dist/bill-history-model.js": "53a727f7788591c987d69b34d356f3e3d02e183eadf24964f0382fa7940215ac",
+    "dist/correspondence-model.js": "7ceb7ad46f330cde67aa24ceb34e9b5efe0ccb80716f384d0b50b49c10604ded",
+    "dist/councils.js": "398917d03894e08815effd134f7abf9d8f328d8f23f3505dc03f12c209c48396",
+    "dist/ctr-preparation.js": "e78bc5e6cebcbd6792c30dd821beab88feecd715b371d987c372ac7005df7062",
+    "dist/documents-model.js": "2ed63fbc3e521ec01132978619d92df2a16c6d7726d50f09ced714eee4d90144",
+    "dist/evidence-checklist.js": "74547910de0b1e38e555ea5903a9ea95456c7ab629bc76cf1181ef7ecab7c124",
+    "dist/flatmate-ledger.js": "e82bab183c4e4fba4ac57b06321594bbe7b7ccdf3194032715c362b9d37b34cd",
+    "dist/form-drafts.js": "54451bdc3c7afb4f08ec04342cb4b7601a935851f8aebfe707bf453e564cac32",
+    "dist/household-progress.js": "22c99b49e0d733a8658ba9da12ae7b0a6d7da2c9021f7c1e71d5e3e31b6d3a41",
+    "dist/household.js": "a7fc6e983666a761cdc5fc9c197e772e9bb3b5a62b5e71623e4fd7fe9c0f8af5",
+    "dist/issues.js": "408dd13a4f5b0746e99c9f1f0e85195fe9389ec1eeb219ad85da26c2ee569bfb",
+    "dist/model.js": "88583571e0bbf7c3cdb8879caadd33860a9249077fc33858cc391669b90cb379",
+    "dist/move-recovery-model.js": "7286ec5d9f1a7cd3cab9aee87bfb2e6654ae3eec4c90774613fafb96abc744d3",
+    "dist/moving-model.js": "c54efdd4d8d34cfb1dd0087969bc58c451d03a7eb988d25c74caffe646c49262",
+    "dist/refund-model.js": "23206d198cb777629feffae6c1aeda8a6258ec11ba87f6f38abda7ab2d7b09f3",
+    "dist/registration-progress.js": "8de326f6c88e7c1158d976dabbfed7bcca396a94ec357309a91e9c0edbcbb8fd",
+    "worker/documents.js": "023c471f8618a30395e9d6ebe0497a19de6d46b42919f9ce90684d61d21f3493",
+    "worker/vault.js": "a73c856872677cd1c15476e24261459f54f1e6243dd76ffd089c47b5d402bdc3",
+    "worker/workspace.js": "8e0666197a31d13a55138594a3e4733e563d47b69ba774d83c6033e129681ef2"
+  },
+  "fixtures": [
+    {
+      "file": "empty.json",
+      "extension": null,
+      "constructors": [
+        "model.freshState(false)"
+      ],
+      "sha256": "f743f2b2b2db76f4aa12be963d62e9b406f80b21bdef24e202ff1037a33a455f"
+    },
+    {
+      "file": "legacy-case.json",
+      "extension": null,
+      "constructors": [
+        "model.js exact core case shape; no extensions"
+      ],
+      "sha256": "046ee124d313678af7d30b062022fe1158d692bd434dd9253d44567da4eaf959"
+    },
+    {
+      "file": "refund.json",
+      "extension": "refund",
+      "constructors": [
+        "freshRefund",
+        "transitionRefund(review/sent)",
+        "refundCase"
+      ],
+      "sha256": "caec4ae9ec279e3df427eb7ba3ab7537ff500c72fb7e430fb6c190a8b76482d7"
+    },
+    {
+      "file": "move-recovery.json",
+      "extension": "moveRecovery",
+      "constructors": [
+        "freshMoveRecovery",
+        "updateMoveRecovery",
+        "reviewMoveRecovery",
+        "recordMoveRecoveryEvent(reported)",
+        "moveRecoveryCase"
+      ],
+      "sha256": "7da3ebdf495174b2c39c5174583e3c625b9a1652d49c36e72c776d294cde3587"
+    },
+    {
+      "file": "correspondence.json",
+      "extension": "correspondence",
+      "constructors": [
+        "freshCorrespondence",
+        "recordCorrespondence",
+        "appendComplaintEvent(sent)",
+        "correspondenceCase"
+      ],
+      "sha256": "25eb88c08d89c85e24abf36eba915050c785d391ae3ce4832b7805bace296ede"
+    },
+    {
+      "file": "bill-history.json",
+      "extension": "billHistory",
+      "constructors": [
+        "freshBillHistory",
+        "appendBill(provisional/final)",
+        "billHistoryCase"
+      ],
+      "sha256": "24c69b1690b2efad81ed3dee7ede409d3d5085c009fd0aafa58e6e452b3cb44b"
+    },
+    {
+      "file": "household-progress.json",
+      "extension": "householdProgress",
+      "constructors": [
+        "freshHouseholdProgress",
+        "appendHouseholdProgressEvent(review-request)",
+        "householdProgressCase"
+      ],
+      "sha256": "92c3333bf10e115663319293feeeae53146c1c6fe92c592afa6653cef27b5411"
+    },
+    {
+      "file": "registration-progress.json",
+      "extension": "registrationProgress",
+      "constructors": [
+        "freshRegistrationProgress",
+        "updateRegistrationProgress",
+        "appendRegistrationEvent(registered)",
+        "registrationProgressCase"
+      ],
+      "sha256": "8c6c9fa9d08671e05dac073cb4b63942128357a1c48d1d266898d244e1d69612"
+    },
+    {
+      "file": "legacy-affordability.json",
+      "extension": null,
+      "constructors": [
+        "freshAffordability",
+        "affordabilityCase",
+        "affordabilityAppendEvent(request)"
+      ],
+      "sha256": "154e2354da9b9064d11f9730bc7aed4e99ac186513663472b1f22d955906e8a2"
+    },
+    {
+      "file": "affordability-advice.json",
+      "extension": "affordabilityAdvice",
+      "constructors": [
+        "freshAffordabilityAdvice",
+        "appendAffordabilityAdviceEvent(budget-reviewed)",
+        "affordabilityAdviceCase"
+      ],
+      "sha256": "e0b9aea465f51b6ad31fa44c91ffc54385f03c46ab0edb37b27c030fdd9d4c75"
+    },
+    {
+      "file": "ctr-preparation.json",
+      "extension": "ctrPreparation",
+      "constructors": [
+        "freshCtrPreparation",
+        "ctrPreparationCase"
+      ],
+      "sha256": "c179bc60870ec70799a6a5eab2691d4ffcafe1ba15d6f15b54b99fd2b341285e"
+    },
+    {
+      "file": "arrears-timeline.json",
+      "extension": "arrearsTimeline",
+      "constructors": [
+        "freshArrearsTimeline",
+        "arrearsStatementDraft",
+        "arrearsTimelineCase"
+      ],
+      "sha256": "d53bd91d02e9cfda586e6fea12e2c31860a9a6c0bedcc98de08a87c5c31fefba"
+    },
+    {
+      "file": "evidence-checklist.json",
+      "extension": "evidenceChecklist",
+      "constructors": [
+        "freshEvidenceChecklist",
+        "appendEvidenceEvent(request-sent/received)",
+        "evidenceChecklistCase"
+      ],
+      "sha256": "174e7b8e7a886ed17a6fc38334c4e87301db50b7ea5970d34ba317033a600238"
+    }
+  ],
+  "fixtureAsOf": "2026-12-04"
+}

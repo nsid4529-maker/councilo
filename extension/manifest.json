@@ -1,0 +1,72 @@
+{
+  "manifest_version": 3,
+  "name": "Councilo council assistant",
+  "version": "0.5.0",
+  "description": "A guided form helper for confirmed Newham and Southwark council tax details. Never submits a final declaration.",
+  "minimum_chrome_version": "120",
+  "permissions": [
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://councilo.example.com/*",
+    "https://espws.necsws.com/ords/pwslive/*",
+    "https://coa.myforms.southwark.gov.uk/CoaPlus/*",
+    "https://newham-self.achieveservice.com/service/CTax_Contact_Us",
+    "https://newham-self.achieveservice.com/service/ebilling_request",
+    "https://myforms.southwark.gov.uk/COUNCILTAXENQUIRYSFORM/*",
+    "https://www.newham.gov.uk/council-tax*",
+    "https://www.southwark.gov.uk/council-tax*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://councilo.example.com/*"
+      ],
+      "js": [
+        "bridge.js"
+      ],
+      "all_frames": false,
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://espws.necsws.com/ords/pwslive/*",
+        "https://coa.myforms.southwark.gov.uk/CoaPlus/*",
+        "https://newham-self.achieveservice.com/service/CTax_Contact_Us",
+        "https://newham-self.achieveservice.com/service/ebilling_request",
+        "https://myforms.southwark.gov.uk/COUNCILTAXENQUIRYSFORM/*",
+        "https://www.newham.gov.uk/council-tax*",
+        "https://www.southwark.gov.uk/council-tax*"
+      ],
+      "js": [
+        "council.js"
+      ],
+      "all_frames": false,
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "policy.js",
+        "newham-reading.js"
+      ],
+      "matches": [
+        "https://espws.necsws.com/*",
+        "https://coa.myforms.southwark.gov.uk/*",
+        "https://newham-self.achieveservice.com/*",
+        "https://myforms.southwark.gov.uk/*",
+        "https://www.newham.gov.uk/*",
+        "https://www.southwark.gov.uk/*"
+      ]
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'"
+  }
+}

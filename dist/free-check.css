@@ -1,0 +1,81 @@
+.free-check-page{font-family:var(--font-sans);background:var(--bg-cream);color:var(--ink-dark)}
+.free-intro{max-width:800px;padding:32px 0}
+.free-columns{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:start}
+.free-check-page .card{margin-bottom:24px}
+.free-check-page form{display:grid;gap:12px}
+.free-check-page .field{display:block;margin:16px 0 6px}
+.free-check-page input,.free-check-page select,.free-check-page textarea{width:100%;max-width:100%;min-width:0}
+.free-check-page input[type=checkbox]{width:auto;flex-shrink:0}
+.free-check-page textarea{line-height:1.65}
+.free-check-page details{margin-top:24px}
+.free-check-page p,.free-check-page li,.free-check-page a{overflow-wrap:anywhere}
+.free-check-page [role=alert]:not(:empty){font-weight:700}
+.free-check-page #human-help{background:var(--bg-brown);color:var(--ink-light)}
+.free-check-page #human-help :is(h2,h3,a,label,.form-hint){color:var(--ink-light)}
+.free-check-page #human-help select{color:var(--ink-dark)}
+.free-check-page #advice-links article+article{border-top:1px solid var(--border-brown);padding-top:20px;margin-top:20px}
+.free-check-page #advice-links a{display:inline-block;min-height:44px;padding:8px 0;margin-right:16px}
+.free-check-page #free-result{scroll-margin-top:24px}
+.free-check-page #bill-proposals textarea{max-height:180px}
+.resident-flow{max-width:640px;margin:0 auto;padding:8px 0 24px}
+.resident-flow h1,.resident-flow h2{font-size:2rem;margin:0 0 12px;line-height:1.2}
+.resident-flow p{margin:8px 0 16px}
+.resident-options{display:grid;gap:8px;margin:16px 0}
+.resident-options .button{justify-content:flex-start;text-align:left;min-height:44px;padding:10px 16px}
+.resident-flow .checkbox-field{margin:16px 0}
+.resident-flow details{margin-top:12px}
+.resident-plan-steps{padding-left:24px;margin:12px 0}
+.resident-plan-steps li{padding:4px 0 8px}
+.resident-plan-steps li strong{display:block;font-size:1rem}
+.resident-plan-steps li p{font-size:.875rem;line-height:1.4;margin:4px 0}
+.resident-plan-steps .button{min-height:44px;padding:8px 12px}
+.resident-flow #resident-back{margin-top:16px}
+.free-check-page .button,.free-check-page .button:hover{border:2px solid var(--ink-dark)}
+.free-check-page .button:focus-visible{outline:3px solid var(--ink-dark);outline-offset:3px}
+@media(max-width:760px){.free-columns{grid-template-columns:minmax(0,1fr)}.free-intro{padding-top:12px}.free-check-page .card{padding:24px 20px}.free-check-page .button-row{align-items:stretch}.free-check-page .button-row .button{width:100%}}
+/* First-screen direction: Juice gen_1-BvonPRSC-I7JE-B3XIHJ7T; retain accessible targets and truthful service labels. */
+.free-check-page{background:#ffffff}
+.resident-header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 16px 10px;max-width:640px;margin:auto}
+.resident-logo{display:flex;align-items:center;gap:6px;color:#1c1c1c;text-decoration:none;font-weight:700;font-size:20px;letter-spacing:-.8px}
+.resident-logo-mark{display:flex;align-items:center;gap:4px}
+.resident-logo-mark span{width:17px;height:16px;background:#1666ef;border-radius:4px}
+.resident-logo-mark i{width:11px;height:11px;background:#1666ef;border-radius:50%}
+.resident-header-actions{display:flex;align-items:center;gap:8px}
+.resident-helper-toggle{display:flex;align-items:center;gap:4px;font-size:12px;min-height:44px;color:#1c1c1c}
+.resident-language-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.free-check-page #resident-language{width:auto;min-height:44px;border:1px solid #555555;border-radius:9999px;padding:5px 10px;font-size:12px;background:#f7f7f7;color:#1c1c1c}
+.free-check-page #free-main{max-width:640px;padding:0 14px}
+.resident-front{display:flex;flex-direction:column;gap:12px}
+.resident-front[hidden]{display:none}
+.resident-urgent-card{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff9d9;border-radius:20px;padding:12px 14px}
+.resident-urgent-card strong{display:block;font-size:13px;line-height:1.25;color:#111111}
+.resident-urgent-card span{display:block;font-size:11px;color:#555555;margin-top:2px}
+.free-check-page #moment-urgent{background:#1668f3;color:#ffffff;border:2px solid #1c1c1c;border-radius:9999px;min-height:44px;padding:9px 13px;font-size:12px;font-weight:700;white-space:nowrap;box-shadow:0 4px 12px rgba(22,104,243,.25)}
+.free-check-page #moment-urgent:hover{background:#1668f3}
+.resident-front-intro{padding:2px 2px 0}
+.resident-front-intro h1{font-size:21px;line-height:1.18;letter-spacing:-.4px;color:#111111;margin:0}
+.resident-front-intro p{font-size:12px;color:#555555;margin:4px 0 0}
+.resident-badges{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px}
+.resident-badges span{font-size:11px;padding:3px 8px;border-radius:9999px;border:1px solid #555555;color:#555555;font-weight:500}
+.resident-badges span:nth-child(2){color:#2874bd;border-color:#2874bd}
+.resident-section-label{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.resident-section-label #moment-title{font-size:12px;font-weight:700;color:#111111;margin:0;line-height:1.35}
+.resident-section-label>span{font-size:11px;color:#555555}
+.resident-front #moment-options{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.resident-front #moment-options .button{background:#f7f7f7;color:#1c1c1c;border:1px solid #555555;border-radius:9999px;padding:6px 10px;font-size:12px;min-height:44px;line-height:1.35}
+.resident-front #moment-options .button:hover{background:#d0dcfc;color:#111111;border-color:#2874bd}
+.resident-tools-panel{display:flex;flex-direction:column;gap:7px;background:#f5f3ff;border-radius:24px;padding:12px}
+.resident-tool-row{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;width:100%;background:#e9e7fb;border:1px solid #555555;border-radius:14px;padding:10px 12px;color:#1c1c1c;font-size:13px;font-weight:600;line-height:1.35;min-height:44px;cursor:pointer;font-family:inherit}
+.resident-tool-row:hover{background:#e0dcf9}
+.resident-tool-row.featured{background:#d0dcfc;color:#111111}
+.resident-tool-row span{color:#555555;flex-shrink:0}
+.resident-tool-row:focus-visible,.resident-header :is(a,select,input):focus-visible{outline:3px solid #1c1c1c;outline-offset:3px}
+.resident-start-extras{display:grid;gap:8px;font-size:12px}
+.resident-start-extras .text-link{min-height:44px;text-align:left}
+.resident-start-extras details{margin:0}
+.resident-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:#f7f7f7;border-top:1px solid #e5e5e5;max-width:640px;margin:auto;padding:10px 16px 14px;font-size:11px;color:#555555}
+.resident-footer nav{display:flex;gap:12px;flex-wrap:wrap}
+.resident-footer a{color:#1c1c1c;text-decoration:none;font-weight:500;display:inline-flex;align-items:center;min-height:44px}
+.resident-related{background:#f5f3ff;border-radius:14px;padding:12px;font-size:13px;margin:12px 0}
+.resident-related p{margin:4px 0 8px}
+.resident-related a{display:inline-flex;align-items:center;min-height:44px}

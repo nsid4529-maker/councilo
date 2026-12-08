@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "demo": false,
+  "council": "newham",
+  "accounts": {
+    "newham": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-newham",
+          "type": "arrears-timeline",
+          "title": "Review multi-year arrears and request a statement",
+          "status": "Draft",
+          "due": "2026-12-08",
+          "urgent": false,
+          "notes": "Resident account timeline. Demands, payment notes, council receipts and dated balances are kept separate. No net total or payment allocation is inferred.",
+          "logs": [],
+          "deadline": "",
+          "hearingDate": "",
+          "checkDate": "2026-12-08",
+          "dateKind": "check",
+          "issue": {
+            "facts": {
+              "kind": "bill-error",
+              "intent": "inquiry",
+              "what": "I need to understand the year-by-year charges, receipts and outstanding position on this account.",
+              "outcome": "A dated itemised statement and explanation of payment allocation.",
+              "contactDate": "",
+              "reference": "",
+              "confirmation": "unsure",
+              "followUp": false,
+              "evidence": [],
+              "noticeStage": "",
+              "deadline": "",
+              "hearingDate": "",
+              "checkDate": "2026-12-08"
+            },
+            "draft": "Dear newham Council Tax team,\n\nPlease provide a dated, year-by-year statement for Council Tax account SYNTHETIC-V28-NEWHAM.\n\nYears appearing in my records: 2024/2025. Please also identify any other year included in your current demand.\n\nFor each year, please show the original charge, amendments, discounts or reductions, added costs, payments and credits received, transfers or refunds, and the outstanding balance as at the statement date. Please distinguish pending or unallocated payments and explain their allocation.\n\nPlease identify the account and tax year against each receipt, explain any duplicate or revised demands, and clarify whether the figures include recovery costs. Please explain how the current instalment schedule relates to earlier-year arrears.\n\nMy timeline contains copied demands, my own payment notes, council receipts and dated balances as separate records. I have not added different snapshots together or deducted payments again. Please reconcile them against your records rather than treating my notes as proof of allocation.\n\nThis request does not assume the debt is correct or incorrect, that a payment was received, that recovery is paused, or that a legal deadline has changed. No documents are automatically attached and nothing has been sent by Borough."
+          },
+          "arrearsTimeline": {
+            "version": 1,
+            "councilId": "newham",
+            "accountReference": "SYNTHETIC-V28-NEWHAM",
+            "checkDate": "2026-12-08",
+            "entries": [
+              {
+                "id": "10000000-0000-4000-8000-000000000021",
+                "kind": "demand",
+                "taxYear": "2024/2025",
+                "date": "2025-01-01",
+                "amountPence": 12000,
+                "reference": "SYNTHETIC-SOURCE",
+                "note": "Copied synthetic demand",
+                "documentId": "",
+                "correctsId": ""
+              },
+              {
+                "id": "10000000-0000-4000-8000-000000000022",
+                "kind": "balance",
+                "taxYear": "2024/2025",
+                "date": "2025-02-01",
+                "amountPence": null,
+                "reference": "SYNTHETIC-UNKNOWN",
+                "note": "Unknown synthetic balance",
+                "documentId": "",
+                "correctsId": ""
+              }
+            ]
+          }
+        }
+      ],
+      "payments": []
+    },
+    "southwark": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-southwark",
+          "type": "arrears-timeline",
+          "title": "Review multi-year arrears and request a statement",
+          "status": "Draft",
+          "due": "2026-12-08",
+          "urgent": false,
+          "notes": "Resident account timeline. Demands, payment notes, council receipts and dated balances are kept separate. No net total or payment allocation is inferred.",
+          "logs": [],
+          "deadline": "",
+          "hearingDate": "",
+          "checkDate": "2026-12-08",
+          "dateKind": "check",
+          "issue": {
+            "facts": {
+              "kind": "bill-error",
+              "intent": "inquiry",
+              "what": "I need to understand the year-by-year charges, receipts and outstanding position on this account.",
+              "outcome": "A dated itemised statement and explanation of payment allocation.",
+              "contactDate": "",
+              "reference": "",
+              "confirmation": "unsure",
+              "followUp": false,
+              "evidence": [],
+              "noticeStage": "",
+              "deadline": "",
+              "hearingDate": "",
+              "checkDate": "2026-12-08"
+            },
+            "draft": "Dear southwark Council Tax team,\n\nPlease provide a dated, year-by-year statement for Council Tax account SYNTHETIC-V28-SOUTHWARK.\n\nYears appearing in my records: 2024/2025. Please also identify any other year included in your current demand.\n\nFor each year, please show the original charge, amendments, discounts or reductions, added costs, payments and credits received, transfers or refunds, and the outstanding balance as at the statement date. Please distinguish pending or unallocated payments and explain their allocation.\n\nPlease identify the account and tax year against each receipt, explain any duplicate or revised demands, and clarify whether the figures include recovery costs. Please explain how the current instalment schedule relates to earlier-year arrears.\n\nMy timeline contains copied demands, my own payment notes, council receipts and dated balances as separate records. I have not added different snapshots together or deducted payments again. Please reconcile them against your records rather than treating my notes as proof of allocation.\n\nThis request does not assume the debt is correct or incorrect, that a payment was received, that recovery is paused, or that a legal deadline has changed. No documents are automatically attached and nothing has been sent by Borough."
+          },
+          "arrearsTimeline": {
+            "version": 1,
+            "councilId": "southwark",
+            "accountReference": "SYNTHETIC-V28-SOUTHWARK",
+            "checkDate": "2026-12-08",
+            "entries": [
+              {
+                "id": "10000000-0000-4000-8000-000000000023",
+                "kind": "demand",
+                "taxYear": "2024/2025",
+                "date": "2025-01-01",
+                "amountPence": 12000,
+                "reference": "SYNTHETIC-SOURCE",
+                "note": "Copied synthetic demand",
+                "documentId": "",
+                "correctsId": ""
+              },
+              {
+                "id": "10000000-0000-4000-8000-000000000024",
+                "kind": "balance",
+                "taxYear": "2024/2025",
+                "date": "2025-02-01",
+                "amountPence": null,
+                "reference": "SYNTHETIC-UNKNOWN",
+                "note": "Unknown synthetic balance",
+                "documentId": "",
+                "correctsId": ""
+              }
+            ]
+          }
+        }
+      ],
+      "payments": []
+    }
+  }
+}

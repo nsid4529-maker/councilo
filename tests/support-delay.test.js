@@ -1,0 +1,20 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createIssuePack,caseFromIssue,validStoredIssue} from '../dist/issues.js';
+import {freshCorrespondence,recordCorrespondence,correspondenceCase} from '../dist/correspondence-model.js';
+const facts=()=>({kind:'support-delay',intent:'inquiry',what:'I submitted my Council Tax Reduction claim and am waiting for progress.',outcome:'Please confirm progress and whether a recovery hold has been agreed.',contactDate:'2026-11-01',deadline:'2026-11-30',checkDate:'2026-12-08',reference:'',confirmation:'yes',followUp:true,evidence:['application','notice'],noticeStage:'',hearingDate:''});
+test('both councils get a progress and hold enquiry without an inferred pause or a duplicate claim',()=>{
+ for(const id of ['newham','southwark']){const input=facts(),pack=createIssuePack(input,{id,name:id},'2026-12-04');assert.equal(pack.track.type,'support');assert.equal(pack.route,'contact');assert.equal(pack.canUseAgent,true);assert.match(pack.draft,/Original Council Tax Reduction claim date: 2026-11-01/);assert.match(pack.draft,/not confirmation of an award or a recovery hold/);assert.match(pack.draft,/whether a recovery hold has actually been agreed/);assert.match(pack.seed.goal,/do not start a new application or submit/);assert.equal(pack.track.deadline,'2026-11-30');assert.equal(pack.track.checkDate,'2026-12-08');assert.equal(pack.track.due,'2026-11-30');assert.equal(pack.track.urgent,true);assert.doesNotMatch(pack.draft,/2026-12-08/);assert(validStoredIssue({facts:input,draft:pack.draft}));}
+});
+test('unknown claim date and reference remain unknown and an existing claim is explicitly confirmed',()=>{
+ const input={...facts(),contactDate:'',reference:'',confirmation:'unsure',deadline:''};const pack=createIssuePack(input,{id:'newham',name:'Newham'});assert.equal(pack.track.due,input.checkDate);assert.equal(pack.urgent,false);assert.doesNotMatch(pack.draft,/Original Council Tax Reduction claim date:|Original claim or acknowledgement reference:|received a written acknowledgement/);assert.throws(()=>createIssuePack({...input,followUp:false},{id:'newham',name:'Newham'}),/existing Council Tax Reduction claim/);
+});
+test('hearing and notice dates are distinct and retain earliest real date, including past dates',()=>{
+ const input={...facts(),hearingDate:'2026-11-20'},pack=createIssuePack(input,{id:'southwark',name:'Southwark'});assert.equal(pack.track.due,'2026-11-20');assert.equal(pack.track.dateKind,'hearing');assert.equal(pack.track.deadline,'2026-11-30');assert.equal(pack.track.checkDate,'2026-12-08');assert.match(pack.draft,/Hearing date stated on my notice: 2026-11-20/);
+});
+test('exact council acknowledgement and later edited enquiry preserve history without resolving or claiming a hold',()=>{
+ const input=facts(),council={id:'newham',name:'Newham'},pack=createIssuePack(input,council);let item=caseFromIssue(pack,input,pack.draft,null,'synthetic-support');item.status='Awaiting council';item.logs=[{date:'2026-11-20',text:'Synthetic resident chase.'}];
+ const record=recordCorrespondence(freshCorrespondence(),{id:'00000001-1111-4111-8111-111111111111',receivedOn:'2026-12-01',channel:'email',text:'We acknowledge receipt. No recovery hold is confirmed.',reference:'SYNTHETIC-ACK',documentId:'',outgoingDraft:item.issue.draft},'2026-12-04');item=correspondenceCase(record,item);
+ const before=structuredClone(item),changed={...input,reference:'SYNTHETIC-CLAIM',outcome:'Please explain the pending administrative step.'};const updated=caseFromIssue(createIssuePack(changed,council),changed,'Resident revised draft',item);
+ assert.equal(updated.status,'Awaiting council');assert.deepEqual(updated.correspondence,before.correspondence);assert.deepEqual(updated.logs,before.logs);assert.equal(updated.deadline,before.deadline);assert.equal(updated.correspondence.entries[0].text,'We acknowledge receipt. No recovery hold is confirmed.');assert.equal(updated.correspondence.entries[0].outgoingDraft,before.issue.draft);assert.deepEqual(item,before);
+});

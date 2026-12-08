@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "demo": false,
+  "council": "newham",
+  "accounts": {
+    "newham": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-newham",
+          "type": "ctr-preparation",
+          "title": "Prepare Council Tax Reduction questions",
+          "status": "Needs you",
+          "due": "2026-12-08",
+          "urgent": false,
+          "notes": "Preparation only: no claim, award or collection hold is created.",
+          "logs": [],
+          "ctrPreparation": {
+            "version": 1,
+            "councilId": "newham",
+            "stage": "unsure",
+            "accountReady": "unsure",
+            "topics": [],
+            "ready": [],
+            "checkDate": "2026-12-08"
+          },
+          "checkDate": "2026-12-08",
+          "dateKind": "check"
+        }
+      ],
+      "payments": []
+    },
+    "southwark": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-southwark",
+          "type": "ctr-preparation",
+          "title": "Prepare Council Tax Reduction questions",
+          "status": "Needs you",
+          "due": "2026-12-08",
+          "urgent": false,
+          "notes": "Preparation only: no claim, award or collection hold is created.",
+          "logs": [],
+          "ctrPreparation": {
+            "version": 1,
+            "councilId": "southwark",
+            "stage": "unsure",
+            "accountReady": "unsure",
+            "topics": [],
+            "ready": [],
+            "checkDate": "2026-12-08"
+          },
+          "checkDate": "2026-12-08",
+          "dateKind": "check"
+        }
+      ],
+      "payments": []
+    }
+  }
+}

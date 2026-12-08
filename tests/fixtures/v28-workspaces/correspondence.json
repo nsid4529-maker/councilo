@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "demo": false,
+  "council": "newham",
+  "accounts": {
+    "newham": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-newham",
+          "type": "query",
+          "title": "Synthetic v28 case",
+          "status": "Awaiting council",
+          "due": "2026-12-12",
+          "urgent": true,
+          "notes": "Synthetic preserved notes",
+          "logs": [
+            {
+              "date": "2026-12-01",
+              "text": "Synthetic original contact"
+            },
+            {
+              "date": "2026-12-01",
+              "text": "Reply recorded as received on 2026-12-01 via Post. Reference: SYNTHETIC-REPLY. Exact text and any outgoing draft snapshot are kept in correspondence; this is not proof of sending, a confirmed hold or a resolution."
+            },
+            {
+              "date": "2026-12-01",
+              "text": "Council service complaint: Sent by me. Recorded recipient: Synthetic council complaints team. Stage 1 recorded by me. Resident record only; no submission, hold or legal deadline is inferred."
+            }
+          ],
+          "deadline": "2026-12-12",
+          "checkDate": "2026-12-08",
+          "dateKind": "notice",
+          "correspondence": {
+            "version": 1,
+            "nextAction": "",
+            "checkDate": "",
+            "entries": [
+              {
+                "id": "10000000-0000-4000-8000-000000000003",
+                "receivedOn": "2026-12-01",
+                "channel": "post",
+                "text": "Exact synthetic reply. No resolution inferred.",
+                "reference": "SYNTHETIC-REPLY",
+                "documentId": "",
+                "outgoingDraft": "",
+                "kind": "received",
+                "correctsId": "",
+                "recordedOn": "2026-12-04"
+              }
+            ],
+            "complaint": {
+              "version": 1,
+              "track": "service",
+              "recipient": "Synthetic council complaints team",
+              "events": [
+                {
+                  "id": "10000000-0000-4000-8000-000000000004",
+                  "kind": "sent",
+                  "stage": "stage-1",
+                  "date": "2026-12-01",
+                  "reference": "SYNTHETIC-COMPLAINT",
+                  "note": "Synthetic resident-recorded complaint",
+                  "relatedId": "",
+                  "promisedDate": ""
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "payments": []
+    },
+    "southwark": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-southwark",
+          "type": "query",
+          "title": "Synthetic v28 case",
+          "status": "Awaiting council",
+          "due": "2026-12-12",
+          "urgent": true,
+          "notes": "Synthetic preserved notes",
+          "logs": [
+            {
+              "date": "2026-12-01",
+              "text": "Synthetic original contact"
+            },
+            {
+              "date": "2026-12-01",
+              "text": "Reply recorded as received on 2026-12-01 via Post. Reference: SYNTHETIC-REPLY. Exact text and any outgoing draft snapshot are kept in correspondence; this is not proof of sending, a confirmed hold or a resolution."
+            },
+            {
+              "date": "2026-12-01",
+              "text": "Council service complaint: Sent by me. Recorded recipient: Synthetic council complaints team. Stage 1 recorded by me. Resident record only; no submission, hold or legal deadline is inferred."
+            }
+          ],
+          "deadline": "2026-12-12",
+          "checkDate": "2026-12-08",
+          "dateKind": "notice",
+          "correspondence": {
+            "version": 1,
+            "nextAction": "",
+            "checkDate": "",
+            "entries": [
+              {
+                "id": "10000000-0000-4000-8000-000000000005",
+                "receivedOn": "2026-12-01",
+                "channel": "post",
+                "text": "Exact synthetic reply. No resolution inferred.",
+                "reference": "SYNTHETIC-REPLY",
+                "documentId": "",
+                "outgoingDraft": "",
+                "kind": "received",
+                "correctsId": "",
+                "recordedOn": "2026-12-04"
+              }
+            ],
+            "complaint": {
+              "version": 1,
+              "track": "service",
+              "recipient": "Synthetic council complaints team",
+              "events": [
+                {
+                  "id": "10000000-0000-4000-8000-000000000006",
+                  "kind": "sent",
+                  "stage": "stage-1",
+                  "date": "2026-12-01",
+                  "reference": "SYNTHETIC-COMPLAINT",
+                  "note": "Synthetic resident-recorded complaint",
+                  "relatedId": "",
+                  "promisedDate": ""
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "payments": []
+    }
+  }
+}

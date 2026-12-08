@@ -1,0 +1,1018 @@
+{
+  "version": 1,
+  "scope": "Exact reviewed HTML-builder definitions and their existing caller contexts only. No wildcard files, raw-expression catch-all or blanket source approval. Formatting/comments are token-normalized; logic changes require review.",
+  "helpers": [
+    {
+      "file": "dist/affordability-ui.js",
+      "name": "affordabilityLink",
+      "fingerprint": "62a285c132f1ee41357f1918f27d105ed5e34115373e8b0f118d230fae05a0f8",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "1c3b533c3c105afe427b23a19268eaec42612bee0340f0ddc69c7834cb530b5e"
+        },
+        {
+          "name": "renderHistory",
+          "fingerprint": "6949ef6398060d679a631d2dfe7b92e2be7a5032840b888d517bcf45f3b2f70b"
+        },
+        {
+          "name": "refresh",
+          "fingerprint": "09d68847c18f15824a67c587c3375b23d16e7d0c9ace582e0689c4b6a1be5571"
+        },
+        {
+          "name": "renderAdvice",
+          "fingerprint": "ff88d09ad42e0fc7ccef896adde9ac698f45479b5540b009494ef62155dc1b34"
+        }
+      ],
+      "reason": "Official-link HTML helper escapes both URL/label and restricts or selects source-configured destinations. Exact helper and caller contexts are pinned; no raw document markup."
+    },
+    {
+      "file": "dist/affordability-ui.js",
+      "name": "input",
+      "fingerprint": "40d87cd12141e0b310bd336082b6df77f2e7610b39d53997db62796398849847",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "1c3b533c3c105afe427b23a19268eaec42612bee0340f0ddc69c7834cb530b5e"
+        }
+      ],
+      "reason": "Local field factory escapes resident values. Field names, labels, types and attribute fragments are fixed at these reviewed call sites; changed builder or caller contexts require review."
+    },
+    {
+      "file": "dist/affordability-ui.js",
+      "name": "select",
+      "fingerprint": "4fbe8ef5717f535e08d833039349a39ab74c01261bc47718f667bf5fa50ece7d",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "1c3b533c3c105afe427b23a19268eaec42612bee0340f0ddc69c7834cb530b5e"
+        }
+      ],
+      "reason": "Local selector factory escapes labels from configured options; field names and option keys are fixed enums at the pinned reviewed callers."
+    },
+    {
+      "name": "today",
+      "sourceFile": "dist/model.js",
+      "definition": "today",
+      "fingerprint": "680c9d1ed126a48b6840388fef4ea2ef43b02bc4ee77b0874531aabcad0fb32d",
+      "reason": "Shared calendar helper returns an ISO date from the clock, never resident/OCR text; imported definition and exact caller contexts are pinned.",
+      "files": [
+        "dist/affordability-ui.js",
+        "dist/arrears-timeline-ui.js",
+        "dist/bill-history-ui.js",
+        "dist/call-import-ui.js",
+        "dist/correspondence-ui.js",
+        "dist/evidence-checklist-ui.js",
+        "dist/flatmate-ledger-ui.js",
+        "dist/household-ui.js",
+        "dist/issue-ui.js",
+        "dist/move-recovery-ui.js",
+        "dist/premium-ui.js",
+        "dist/refund-ui.js",
+        "dist/registration-progress-ui.js",
+        "dist/vault-ui.js"
+      ],
+      "callersByFile": {
+        "dist/affordability-ui.js": [
+          {
+            "name": "renderHistory",
+            "fingerprint": "6949ef6398060d679a631d2dfe7b92e2be7a5032840b888d517bcf45f3b2f70b"
+          },
+          {
+            "name": "renderAdvice",
+            "fingerprint": "ff88d09ad42e0fc7ccef896adde9ac698f45479b5540b009494ef62155dc1b34"
+          }
+        ],
+        "dist/arrears-timeline-ui.js": [
+          {
+            "name": "render",
+            "fingerprint": "0eb41778937692db2521e6c92a6786a46bf912cc7d40bdbf387fdf218bc9626e"
+          }
+        ],
+        "dist/bill-history-ui.js": [
+          {
+            "name": "render",
+            "fingerprint": "23dce382d0f26c646b17c46948acb61aaa9e35b0a58adf6863f431d98070ee2e"
+          }
+        ],
+        "dist/call-import-ui.js": [
+          {
+            "name": "render",
+            "fingerprint": "72e5954c617a128a2d5b50d3cd01a3f5d436bd969a9429e8d83171e78f38ec81"
+          }
+        ],
+        "dist/correspondence-ui.js": [
+          {
+            "name": "render",
+            "fingerprint": "9ec0599346a8bbc62df6bd4e5f591bb2a849c8317c7dc1ce4953ae52b6ee69e9"
+          }
+        ],
+        "dist/evidence-checklist-ui.js": [
+          {
+            "name": "render",
+            "fingerprint": "e07ccfd8ae998e5e86d9bafd58d3a7f7e428d4f370425e47aca95a329612be25"
+          }
+        ],
+        "dist/flatmate-ledger-ui.js": [
+          {
+            "name": "render",
+            "fingerprint": "00d6ba747510a16b28ca541e0d95306f46b8358a84d253d480874d8a9f691590"
+          }
+        ],
+        "dist/household-ui.js": [
+          {
+            "name": "render",
+            "fingerprint": "273605c36f134941f6c8265e5897709b4f8b08197b95554985344ca5703d46e9"
+          }
+        ],
+        "dist/issue-ui.js": [
+          {
+            "name": "renderForm",
+            "fingerprint": "1fefa2b4074c6e733664311a7e0e23202d0ad2a1a09f2862d079d5f97822e48f"
+          }
+        ],
+        "dist/move-recovery-ui.js": [
+          {
+            "name": "render",
+            "fingerprint": "7eb4914f2489616ec870fd4ee5da1d1c56b6a655307fe9d55a2561de0179fe1a"
+          }
+        ],
+        "dist/premium-ui.js": [
+          {
+            "name": "render",
+            "fingerprint": "2f7f8793b50848110041d14bff61a06bdfabec24c622d6884ad3405fcf707655"
+          }
+        ],
+        "dist/refund-ui.js": [
+          {
+            "name": "render",
+            "fingerprint": "a438d6de23002f4e34aa99486927beec11fc242788ef3df6305693a9ee7b64bd"
+          }
+        ],
+        "dist/registration-progress-ui.js": [
+          {
+            "name": "render",
+            "fingerprint": "dc5f8d8a26514d9d0f8be77ff29016761a4e1a372a5213979bea2c4ada8d6364"
+          }
+        ],
+        "dist/vault-ui.js": [
+          {
+            "name": "render",
+            "fingerprint": "ea4866f13ea7dd6c2d82ef731674c60ed032971f6e118256512673ec3b9ce28d"
+          }
+        ]
+      }
+    },
+    {
+      "file": "dist/app.js",
+      "name": "btn",
+      "fingerprint": "bb2f9d9c603811e5289165bab4f74e8b400d5e8682c06f867a38e16e5aa85fd6",
+      "callers": [
+        {
+          "name": "workspaceSettings",
+          "fingerprint": "d5e39439e9cd68da98d1123354bce0f551b700fd2a98c5d79b728e7c372472f3"
+        },
+        {
+          "name": "render",
+          "fingerprint": "e98a6a1eca949e88a3c6f9702921966be37a13c996fb324ccc11d9f14e96816b"
+        },
+        {
+          "name": "setup",
+          "fingerprint": "f46d62c3843323c9ed3ebf873d8b117ea57917a73e0947ffbe5e0d58ef44c0fd"
+        },
+        {
+          "name": "paperless",
+          "fingerprint": "4564acb212f74289127917d1dab861da3e6552cd5f7bda7253ce0c5bac7f2edf"
+        },
+        {
+          "name": "refund",
+          "fingerprint": "2c342d2a108c3cf6801bb39370d18d761b9e546357fbdfe4bb01ff018b8e3d74"
+        },
+        {
+          "name": "openCase",
+          "fingerprint": "fb71f2e7225c27961be285176ef218b948891f1409cc6d1797d3a130712e6404"
+        },
+        {
+          "name": "draft",
+          "fingerprint": "8bde907323f3411cd8dad2278d5c2fe9ea4d2e0fa1c2df207e9eaa0503e68cc4"
+        },
+        {
+          "name": "help",
+          "fingerprint": "d65a7724ac7430da088946419016bc834f081242a7b054f0c4d53db676a0f167"
+        },
+        {
+          "name": "actions",
+          "fingerprint": "af670c532076c10312b366026269b4a07d659806c3328a59f07dfd2af73dc41e"
+        },
+        {
+          "name": "openCasePack",
+          "fingerprint": "d56971c503eeaf3de4c9beac32d557b3d7569dbd9754b26e4704c5a50701d0a0"
+        },
+        {
+          "name": "discountSetupCard",
+          "fingerprint": "4abbc05fb5df86ac7877d068e75440a0a6d000175cd3fda75c7a37d52f3c8e32"
+        },
+        {
+          "name": "caseTools",
+          "fingerprint": "f08b46eb97a74e1b1f6455ed60e397b1472ce82e1e6015f48e3cc83f323983fb"
+        }
+      ],
+      "reason": "Button markup factory. Only reviewed safe label/action/class/attribute expressions may be passed; caller contexts are pinned. It is not an arbitrary HTML passthrough.",
+      "safeArguments": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "file": "dist/app.js",
+      "name": "overview",
+      "fingerprint": "5b317818a372a9a596aa023fc557c64c87e48d83fc2ae4cbdeaed5cf5589757e",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "e98a6a1eca949e88a3c6f9702921966be37a13c996fb324ccc11d9f14e96816b"
+        }
+      ],
+      "reason": "Known overview content builder: resident text is escaped, raw counters/IDs are validated state values and task labels are internal constants. Only the closed view-dispatch caller is approved."
+    },
+    {
+      "file": "dist/app.js",
+      "name": "casesView",
+      "fingerprint": "582ce1eb0b651d51cf23215cf22cbd7b153d9d6a9ec196fe1438682dfc410b07",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "e98a6a1eca949e88a3c6f9702921966be37a13c996fb324ccc11d9f14e96816b"
+        }
+      ],
+      "reason": "Known Cases content builder: case text is escaped, IDs/status/date values derive from validated records and fixed enums. Only the closed view-dispatch caller is approved."
+    },
+    {
+      "file": "dist/app.js",
+      "name": "paymentsView",
+      "fingerprint": "8ce2ee289e5ff128b44980287fbd731322e9a9f43d42c136970a81b35fdf817d",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "e98a6a1eca949e88a3c6f9702921966be37a13c996fb324ccc11d9f14e96816b"
+        }
+      ],
+      "reason": "Known Payments content builder: source-labelled amounts are formatted, resident text escaped, account/year records validated. Only the closed view-dispatch caller is approved."
+    },
+    {
+      "file": "dist/app.js",
+      "name": "guideView",
+      "fingerprint": "c22ef8a1ac6320b0d54e63a6e5f5e03d2800af65ebd28f24db2da393e4feaa99",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "e98a6a1eca949e88a3c6f9702921966be37a13c996fb324ccc11d9f14e96816b"
+        }
+      ],
+      "reason": "Known Guide content builder composes reviewed council source messages and official links; fixed internal task labels only. Only the closed view-dispatch caller is approved."
+    },
+    {
+      "file": "dist/app.js",
+      "name": "link",
+      "fingerprint": "fdf6bd54b29afbcda1f9a6a21b5021f070cf498f99203f5c642e1b37434659eb",
+      "callers": [
+        {
+          "name": "paperless",
+          "fingerprint": "4564acb212f74289127917d1dab861da3e6552cd5f7bda7253ce0c5bac7f2edf"
+        },
+        {
+          "name": "openCase",
+          "fingerprint": "fb71f2e7225c27961be285176ef218b948891f1409cc6d1797d3a130712e6404"
+        },
+        {
+          "name": "draft",
+          "fingerprint": "8bde907323f3411cd8dad2278d5c2fe9ea4d2e0fa1c2df207e9eaa0503e68cc4"
+        },
+        {
+          "name": "help",
+          "fingerprint": "d65a7724ac7430da088946419016bc834f081242a7b054f0c4d53db676a0f167"
+        }
+      ],
+      "reason": "Anchor factory escapes URL and visible text; caller supplies fixed class names and source-configured official URLs. Caller contexts are pinned.",
+      "safeArguments": [
+        2
+      ]
+    },
+    {
+      "file": "dist/app.js",
+      "name": "councilPaymentGuidance",
+      "fingerprint": "b52f17f52b15ba0497977c216874c8c3511d83c0d161e7fe83d0da86a355fb8a",
+      "callers": [
+        {
+          "name": "help",
+          "fingerprint": "d65a7724ac7430da088946419016bc834f081242a7b054f0c4d53db676a0f167"
+        }
+      ],
+      "reason": "Payment guidance renderer escapes council-configured text and composes the reviewed link/date helpers. No resident notice/OCR text enters raw."
+    },
+    {
+      "file": "dist/app.js",
+      "name": "sourceGuidance",
+      "fingerprint": "d1f60c33be5ac41e1b573778eb61746d632fcdf527648ec1f4b4a8d9be538b12",
+      "callers": [
+        {
+          "name": "help",
+          "fingerprint": "d65a7724ac7430da088946419016bc834f081242a7b054f0c4d53db676a0f167"
+        }
+      ],
+      "reason": "Source-status HTML builder escapes configured messages/URLs; unescaped status labels are fixed internal choices and date formatter output. Exact builder and callers pinned."
+    },
+    {
+      "file": "dist/correspondence-ui.js",
+      "name": "complaintLink",
+      "fingerprint": "b383983bbd459b7d98729220d5e8ccba8c8ce19996959a33ad8b7b1690992a12",
+      "callers": [
+        {
+          "name": "update",
+          "fingerprint": "6c1f71ddbd55558c6c549c6821209a52a44a96fa96b3494197ffb57079b132e8"
+        }
+      ],
+      "reason": "Official-link HTML helper escapes both URL/label and restricts or selects source-configured destinations. Exact helper and caller contexts are pinned; no raw document markup."
+    },
+    {
+      "file": "dist/correspondence-ui.js",
+      "name": "complaintHTML",
+      "fingerprint": "29043dd5acdfc51dc827860fc0ef0bd0f18a4d2e030936f6654aca1f65cbef2d",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "9ec0599346a8bbc62df6bd4e5f591bb2a849c8317c7dc1ce4953ae52b6ee69e9"
+        }
+      ],
+      "reason": "Complaint controls renderer: correspondence free text is escaped; UUID/date/type values come from validated case records, while options/attributes are fixed workflow enums. Exact definition and callers pinned."
+    },
+    {
+      "file": "dist/cost-estimate-ui.js",
+      "name": "costLink",
+      "fingerprint": "80d4d8e0ae189a42e029bf60ba8b64640ab4b83e814886d77dda9bd323915dd5",
+      "callers": [
+        {
+          "name": "open",
+          "fingerprint": "267f7e9a4138d624b1f87824abf8100b076fb2b2db43441429ffdbae09c9115d"
+        },
+        {
+          "name": "openPending",
+          "fingerprint": "13298fc39623ea8f3917f9599aa50f26e797d8efb3918260ed06b41451fdf49f"
+        }
+      ],
+      "reason": "Official-link HTML helper escapes both URL/label and restricts or selects source-configured destinations. Exact helper and caller contexts are pinned; no raw document markup."
+    },
+    {
+      "file": "dist/council-snapshot-ui.js",
+      "name": "amount",
+      "fingerprint": "6a78c3055e33611ef1c5e8bb072857aad09c411a5fc5c9b970908084e36c859a",
+      "callers": [
+        {
+          "name": "openImport",
+          "fingerprint": "994ff326a5de257336dc744bd00d612111b25f5b0dba52e46d2af296f103f097"
+        }
+      ],
+      "reason": "Account-reading amount input factory escapes supplied values and uses fixed labels/names/flags at pinned callers; never raw notice markup."
+    },
+    {
+      "file": "dist/council-snapshot-ui.js",
+      "name": "pair",
+      "fingerprint": "437df4ec470604929e0f1b0fbdbcfa9e6fbd253e261c24f32360305755111073",
+      "callers": [
+        {
+          "name": "openImport",
+          "fingerprint": "994ff326a5de257336dc744bd00d612111b25f5b0dba52e46d2af296f103f097"
+        }
+      ],
+      "reason": "Reading display pair escapes source values or composes reviewed money/date formatting; static field labels at pinned callers."
+    },
+    {
+      "file": "dist/council-snapshot-ui.js",
+      "name": "row",
+      "fingerprint": "6db4e04301e9b40c50f12dfb70962ca70ec0507c669f9dfebb68e13f8003ea70",
+      "callers": [
+        {
+          "name": "openImport",
+          "fingerprint": "994ff326a5de257336dc744bd00d612111b25f5b0dba52e46d2af296f103f097"
+        }
+      ],
+      "reason": "Instalment input row escapes its date and formats only safe integer pence; unknown amounts remain blank. Exact definition and callers pinned."
+    },
+    {
+      "file": "dist/council-snapshot-ui.js",
+      "name": "readableDate",
+      "fingerprint": "15b6460faba216fe9bf8e37fdd3acfc5251a726a4a95018b4ecf306e694c915f",
+      "callers": [
+        {
+          "name": "showComparison",
+          "fingerprint": "0b2fe7ef9f49229939754e8fb79a6328d763369018755eca99a80e804e100573"
+        }
+      ],
+      "reason": "Reading date formatter validates and formats dates or returns a fixed unknown label; no arbitrary HTML output."
+    },
+    {
+      "file": "dist/council-snapshot-ui.js",
+      "name": "button",
+      "fingerprint": "fd9ef8e357a51c3f9c1af370e34e499019cec0893a1ccba19fa833cab2730bb2",
+      "callers": [
+        {
+          "name": "openImport",
+          "fingerprint": "994ff326a5de257336dc744bd00d612111b25f5b0dba52e46d2af296f103f097"
+        }
+      ],
+      "reason": "Account-reading action button factory uses fixed internal action/label/class parameters at pinned callers; never raw external content."
+    },
+    {
+      "file": "dist/ctr-preparation-ui.js",
+      "name": "ctrLink",
+      "fingerprint": "dec9fa6dd107f2e8a1a32921b2351352573fd63afcb521504be6f14418867258",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "c81d32a5f7339f43ace1b15f796ca578fb4170ebe48de6669ec3e2d5c4fc0013"
+        },
+        {
+          "name": "preview",
+          "fingerprint": "cbabee1648fab2f5d7967f5a811404a6869a2142ce1ec708f280e61f776d6cae"
+        }
+      ],
+      "reason": "Official-link HTML helper escapes both URL/label and restricts or selects source-configured destinations. Exact helper and caller contexts are pinned; no raw document markup."
+    },
+    {
+      "file": "dist/evidence-checklist-ui.js",
+      "name": "ecLink",
+      "fingerprint": "8fb5ab6d4270f356e71d0e25bfc4d7e2ab3f79c1035600ca61a8676e3991f401",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "e07ccfd8ae998e5e86d9bafd58d3a7f7e428d4f370425e47aca95a329612be25"
+        },
+        {
+          "name": "openSpecialistGuidance",
+          "fingerprint": "6f2464be6f3e9e510118d6bb97066d984e4709c90e8e098c2f3df926c452ecea"
+        }
+      ],
+      "reason": "Official-link HTML helper escapes both URL/label and restricts or selects source-configured destinations. Exact helper and caller contexts are pinned; no raw document markup."
+    },
+    {
+      "file": "dist/fee-review-ui.js",
+      "name": "feeLink",
+      "fingerprint": "50804fede4cd05946abc678156f3f7fc3754cc1c8836b3c124ee60c725028699",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "0ceacbaa5e22334c1ff561d8dce875385667dea460523a6ca30c0a03ff93d2e0"
+        },
+        {
+          "name": "showRoute",
+          "fingerprint": "f8caf31fb328e1d201e5db7ccc488d3dac60ae7d7f1073c400ed0b6bc9e869d5"
+        }
+      ],
+      "reason": "Official-link HTML helper escapes both URL/label and restricts or selects source-configured destinations. Exact helper and caller contexts are pinned; no raw document markup."
+    },
+    {
+      "file": "dist/fee-review-ui.js",
+      "name": "input",
+      "fingerprint": "40d87cd12141e0b310bd336082b6df77f2e7610b39d53997db62796398849847",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "0ceacbaa5e22334c1ff561d8dce875385667dea460523a6ca30c0a03ff93d2e0"
+        }
+      ],
+      "reason": "Local field factory escapes resident values. Field names, labels, types and attribute fragments are fixed at these reviewed call sites; changed builder or caller contexts require review."
+    },
+    {
+      "file": "dist/flatmate-ledger-ui.js",
+      "name": "field",
+      "fingerprint": "c4a317fff966aacfdc2a151a71d5b3df3f797076a7f98cf62b6e7849c6e87295",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "00d6ba747510a16b28ca541e0d95306f46b8358a84d253d480874d8a9f691590"
+        }
+      ],
+      "reason": "Local field factory escapes resident values; names/labels/limits are fixed schema parameters at the pinned reviewed callers."
+    },
+    {
+      "file": "dist/household-ui.js",
+      "name": "optionList",
+      "fingerprint": "b15581a2b755775c79fb4711b56a7350727f772c5d20d8f8da753302467f2870",
+      "callers": [
+        {
+          "name": "open",
+          "fingerprint": "c904cb49558b6b0169ef7f03c3b1f8bba3bab04e7285636ac3981f92794ca0c8"
+        },
+        {
+          "name": "renderMembers",
+          "fingerprint": "52da0b9c5acc0a753e70f1e4f312d43de173fb85c947849af4dc144090160ef1"
+        }
+      ],
+      "reason": "Fixed household enum option builder: displayed labels are escaped and option keys are local configured choices, not document contents. Definition and callers pinned."
+    },
+    {
+      "file": "dist/household-ui.js",
+      "name": "officialLink",
+      "fingerprint": "4ef390afbc20364aa303034e0e80949fe593cdf56d5d3b4cf61eec09728ddbbd",
+      "callers": [
+        {
+          "name": "renderResult",
+          "fingerprint": "d4c825a33b350a1e977b0adab0052414b9fd74418eeb5572a07ec61ba4daddb2"
+        },
+        {
+          "name": "preview",
+          "fingerprint": "6f890a05784bb583e7fcccfaf52f3167ede723680dfc0350a44cf8a8f8bd25a4"
+        },
+        {
+          "name": "showRoutes",
+          "fingerprint": "bf7e9fd00533a1066450b266ae4a21f733392b228881aed7d9089caf9e0399a0"
+        },
+        {
+          "name": "showResult",
+          "fingerprint": "d19522486a08ab088f6e16e3fe4e164e4020125f8f67a5f338631e8e5484e335"
+        },
+        {
+          "name": "render",
+          "fingerprint": "273605c36f134941f6c8265e5897709b4f8b08197b95554985344ca5703d46e9"
+        }
+      ],
+      "reason": "Official-link HTML helper escapes both URL/label and restricts or selects source-configured destinations. Exact helper and caller contexts are pinned; no raw document markup."
+    },
+    {
+      "file": "dist/household-ui.js",
+      "name": "taskForm",
+      "fingerprint": "9ea19fd5409ca3dff68e5f0a614fad95c78a63006285fd03e7f3345c186c9a2a",
+      "callers": [
+        {
+          "name": "renderResult",
+          "fingerprint": "d4c825a33b350a1e977b0adab0052414b9fd74418eeb5572a07ec61ba4daddb2"
+        }
+      ],
+      "reason": "Household task HTML: source-reviewed task wording is escaped; action identifiers are internal workflow enums and flags. Exact builder and caller contexts are pinned."
+    },
+    {
+      "file": "dist/household-ui.js",
+      "name": "options",
+      "fingerprint": "f184a76751cc4f673f08b96ceaded70abe4d64564bcc41ad662aa20324e5582e",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "273605c36f134941f6c8265e5897709b4f8b08197b95554985344ca5703d46e9"
+        },
+        {
+          "name": "updateRelated",
+          "fingerprint": "6f801c4fea08e31fc96189885c85b3e790ffe622ab1ef97824270da5ac0e0efd"
+        }
+      ],
+      "reason": "Fixed option builder escapes labels/values and emits only reviewed selection attributes. Exact definition and caller contexts pinned."
+    },
+    {
+      "file": "dist/household-ui.js",
+      "name": "input",
+      "fingerprint": "171379c45953a198d2459be97625c88cd6176adcd0b5aeeacd970bd2520abfed",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "273605c36f134941f6c8265e5897709b4f8b08197b95554985344ca5703d46e9"
+        }
+      ],
+      "reason": "Local field factory escapes resident values. Field names, labels, types and attribute fragments are fixed at these reviewed call sites; changed builder or caller contexts require review."
+    },
+    {
+      "file": "dist/issue-ui.js",
+      "name": "sources",
+      "fingerprint": "d62042799d194c356762e0c161de84e46c0caf602552483829bc931855ee2442",
+      "callers": [
+        {
+          "name": "renderForm",
+          "fingerprint": "1fefa2b4074c6e733664311a7e0e23202d0ad2a1a09f2862d079d5f97822e48f"
+        },
+        {
+          "name": "renderPack",
+          "fingerprint": "ebde4301d089c6af76c1e6c9f173be9ee1874e62e341547d6c4bed7fb5dd6fed"
+        }
+      ],
+      "reason": "Official source summary escapes configured values and composes the vetted route-link helper. Exact helper and callers pinned."
+    },
+    {
+      "file": "dist/issue-ui.js",
+      "name": "routeNotice",
+      "fingerprint": "5552c4fc12629690e73734a018cecd5a5585eb4f6bccbf4213bc9ea29bada9f3",
+      "callers": [
+        {
+          "name": "refresh",
+          "fingerprint": "11e886c69673c6ecf1d8a1beee935c38881e546d82dc085bc1b41e971b1a14d4"
+        },
+        {
+          "name": "renderPack",
+          "fingerprint": "ebde4301d089c6af76c1e6c9f173be9ee1874e62e341547d6c4bed7fb5dd6fed"
+        }
+      ],
+      "reason": "Issue-stage warnings use fixed text and escape the copied deadline, then compose reviewed official route links. Exact function and caller contexts pinned; no recovery hold is inferred from text."
+    },
+    {
+      "file": "dist/issue-ui.js",
+      "name": "routeLink",
+      "fingerprint": "369f2d783196985362f1fd8922159c4d0770f4e1a21198421ab4f9f27988eaef",
+      "callers": [
+        {
+          "name": "renderPack",
+          "fingerprint": "ebde4301d089c6af76c1e6c9f173be9ee1874e62e341547d6c4bed7fb5dd6fed"
+        }
+      ],
+      "reason": "Official-link HTML helper escapes both URL/label and restricts or selects source-configured destinations. Exact helper and caller contexts are pinned; no raw document markup."
+    },
+    {
+      "file": "dist/legacy-migration-ui.js",
+      "name": "renderLegacyMovingHistory",
+      "fingerprint": "f8865a7d75d378f83b044dd11080a920839619a7883849380a10eff8129446f4",
+      "callers": [
+        {
+          "name": "open",
+          "fingerprint": "6a27d93f635006a988202107959f9cc4c45c3ea47251d182f0955b5fcc4891b7"
+        }
+      ],
+      "reason": "Legacy move preview escapes stored answers through legacyMoveFacts and fixed council-name formatting. Original events are schema-validated before this reviewed preview."
+    },
+    {
+      "file": "dist/legacy-migration-ui.js",
+      "name": "renderLegacyCaseHistory",
+      "fingerprint": "dfaf5a2d0331aa31b8e39ac79ed11e4985ca5e79949247b28ebdf71fda9708f4",
+      "callers": [
+        {
+          "name": "open",
+          "fingerprint": "6a27d93f635006a988202107959f9cc4c45c3ea47251d182f0955b5fcc4891b7"
+        }
+      ],
+      "reason": "Legacy history preview escapes resident reply, complaint and event text; emitted stage labels are internal constants. Exact definition and caller contexts pinned."
+    },
+    {
+      "file": "dist/move-agent-ui.js",
+      "name": "movingReference",
+      "fingerprint": "4e7d9cbd134b63c92330665388636e8371d5ba7242c92a678fc1bda3adcb5672",
+      "callers": [
+        {
+          "name": "renderForm",
+          "fingerprint": "77c825e3cd1156d6b7a057c2f554cd7df14993ce26ecf50843fbf02752488711"
+        },
+        {
+          "name": "renderReview",
+          "fingerprint": "bd15e58795a4e34122190d345aebe6d7582ec9223366f189d2b701cb0a7638ef"
+        }
+      ],
+      "reason": "Linked moving reference preview escapes copied account/property facts; the unescaped revision is a validated integer. Exact definition and callers pinned."
+    },
+    {
+      "file": "dist/move-agent-ui.js",
+      "name": "housingInput",
+      "fingerprint": "4d6465ff22d3410b915be82623d9c1ec733a1c416664508144c3343193d63ea8",
+      "callers": [
+        {
+          "name": "renderForm",
+          "fingerprint": "77c825e3cd1156d6b7a057c2f554cd7df14993ce26ecf50843fbf02752488711"
+        },
+        {
+          "name": "renderGenericForm",
+          "fingerprint": "3b8a84feeeede1cc1c4945752d61f4907672ba9440a5b3960fe67f3e03c32492"
+        }
+      ],
+      "reason": "Fixed housing-arrangement selector; current selection is an enum and all values/labels are escaped or fixed constants. Exact definition and callers pinned."
+    },
+    {
+      "file": "dist/move-agent-ui.js",
+      "name": "input",
+      "fingerprint": "668c53a545751985488c208d83bd4d4b183b21eaf30d03a45b8efd986725243e",
+      "callers": [
+        {
+          "name": "renderForm",
+          "fingerprint": "77c825e3cd1156d6b7a057c2f554cd7df14993ce26ecf50843fbf02752488711"
+        },
+        {
+          "name": "renderGenericForm",
+          "fingerprint": "3b8a84feeeede1cc1c4945752d61f4907672ba9440a5b3960fe67f3e03c32492"
+        }
+      ],
+      "reason": "Local field factory escapes resident values. Field names, labels, types and attribute fragments are fixed at these reviewed call sites; changed builder or caller contexts require review."
+    },
+    {
+      "file": "dist/move-agent-ui.js",
+      "name": "installInstructions",
+      "fingerprint": "76b028c652518545ea19d78eccdb0d6d5e7953c5f16f788bfad69ff279183e47",
+      "callers": [
+        {
+          "name": "renderForm",
+          "fingerprint": "77c825e3cd1156d6b7a057c2f554cd7df14993ce26ecf50843fbf02752488711"
+        },
+        {
+          "name": "renderGenericForm",
+          "fingerprint": "3b8a84feeeede1cc1c4945752d61f4907672ba9440a5b3960fe67f3e03c32492"
+        },
+        {
+          "name": "renderReview",
+          "fingerprint": "bd15e58795a4e34122190d345aebe6d7582ec9223366f189d2b701cb0a7638ef"
+        }
+      ],
+      "reason": "Static helper-installation guidance with escaped/configured download and official page links; never letter or OCR contents."
+    },
+    {
+      "file": "dist/move-agent-ui.js",
+      "name": "complaintNotice",
+      "fingerprint": "eadfab57fb018d9b18d7de425680fc638163228378c4061e15892818837cf49f",
+      "callers": [
+        {
+          "name": "renderGenericForm",
+          "fingerprint": "3b8a84feeeede1cc1c4945752d61f4907672ba9440a5b3960fe67f3e03c32492"
+        },
+        {
+          "name": "renderReview",
+          "fingerprint": "bd15e58795a4e34122190d345aebe6d7582ec9223366f189d2b701cb0a7638ef"
+        }
+      ],
+      "reason": "Helper warning composes fixed warning text and a source-validated, escaped official complaint link. No arbitrary resident HTML."
+    },
+    {
+      "file": "dist/move-recovery-ui.js",
+      "name": "recoveryProgressHTML",
+      "fingerprint": "cd6889892a5c6520b59bca8cecc60a814a53dd727f4cd729db717b027fc44b06",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "7eb4914f2489616ec870fd4ee5da1d1c56b6a655307fe9d55a2561de0179fe1a"
+        }
+      ],
+      "reason": "Distinct recovery progress summaries escape all resident/council references and dates and compose reviewed official links; fixed stage text never asserts a hold from free text."
+    },
+    {
+      "file": "dist/move-recovery-ui.js",
+      "name": "recoveryLink",
+      "fingerprint": "e9701b1dec53df8a787b89b90aaae0214db784a83c3f3c83a7508250da7b1bcd",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "7eb4914f2489616ec870fd4ee5da1d1c56b6a655307fe9d55a2561de0179fe1a"
+        },
+        {
+          "name": "referralRoutes",
+          "fingerprint": "8ec2184a03dc35b8ea9b729411f0a18cfeabb962fa7ac121827ccb92e958426a"
+        }
+      ],
+      "reason": "Official-link HTML helper escapes both URL/label and restricts or selects source-configured destinations. Exact helper and caller contexts are pinned; no raw document markup."
+    },
+    {
+      "file": "dist/move-recovery-ui.js",
+      "name": "field",
+      "fingerprint": "58a56fa81cf5d6f5ac31c453e263b8ba84fe32c46fddd94132d6802817486d76",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "7eb4914f2489616ec870fd4ee5da1d1c56b6a655307fe9d55a2561de0179fe1a"
+        }
+      ],
+      "reason": "Local field factory escapes resident values; names/labels/limits are fixed schema parameters at the pinned reviewed callers."
+    },
+    {
+      "file": "dist/move-recovery-ui.js",
+      "name": "date",
+      "fingerprint": "57976012d0489b377487ae6d0cf79bcc2b021a475076d2307f95aa2cf4591679",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "7eb4914f2489616ec870fd4ee5da1d1c56b6a655307fe9d55a2561de0179fe1a"
+        }
+      ],
+      "reason": "Date-specific rendering helper: either a fixed-field date input with escaped saved value, or a locale date formatter. Exact definition and current callers are pinned; no arbitrary date markup is accepted."
+    },
+    {
+      "file": "dist/move-recovery-ui.js",
+      "name": "recoveryEventDetailsHTML",
+      "fingerprint": "b07c01c16182a55dd088f2c4c48a396a5e2f4ee03711c923882aaa33992996ea",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "7eb4914f2489616ec870fd4ee5da1d1c56b6a655307fe9d55a2561de0179fe1a"
+        }
+      ],
+      "reason": "Typed recovery event form uses fixed schema labels/field names and escapes current values; no supplied document markup."
+    },
+    {
+      "file": "dist/move-recovery-ui.js",
+      "name": "recoveryHistory",
+      "fingerprint": "e2a2beb56ed2904464f2152e4e85fb43dd733ff894b70cc3bac71035f52e763a",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "7eb4914f2489616ec870fd4ee5da1d1c56b6a655307fe9d55a2561de0179fe1a"
+        }
+      ],
+      "reason": "Recovery history renders escaped snapshot fields and integer-pence numeric formatting; preserved records pass the strict recovery schema. Exact builder and callers pinned."
+    },
+    {
+      "file": "dist/moving-ui.js",
+      "name": "importFacts",
+      "fingerprint": "c53cf56ff6f83a0e1d50030b7d3236fe8f918712766cd34129e995ffece6f50d",
+      "callers": [
+        {
+          "name": "reviewImport",
+          "fingerprint": "6d3bef562b9a47d1c651406c6e46144b1c57bae3ea35cd87992d709c1c2d0943"
+        }
+      ],
+      "reason": "Read-only imported moving facts escape both labels and resident values; no raw imported HTML is rendered."
+    },
+    {
+      "file": "dist/moving-ui.js",
+      "name": "movingOptions",
+      "fingerprint": "7743f311d9a95caba2f30cc458218d91064c870f947e5b0d981b47821ac2d0df",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "972db98aad8229360d2f6126ef670cca6c8436a09e483bf326218c00f236cbf0"
+        }
+      ],
+      "reason": "Moving enum selector; only fixed internal option arrays are used by the pinned callers. Dynamic resident text is escaped; any builder/caller change requires review."
+    },
+    {
+      "file": "dist/moving-ui.js",
+      "name": "storage",
+      "fingerprint": "07d6a328b4753f878b540a171348d42bdb21db30517c10b323c3862bcdb64b8e",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "972db98aad8229360d2f6126ef670cca6c8436a09e483bf326218c00f236cbf0"
+        }
+      ],
+      "reason": "Static storage consent markup whose only dynamic choices are booleans and fixed strings; no user-provided HTML."
+    },
+    {
+      "file": "dist/moving-ui.js",
+      "name": "movingGuidanceMarkup",
+      "fingerprint": "cbf469c722d5a419959aa902ccb851aec9e8619576137a0cfc1e2bd4e58052a6",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "972db98aad8229360d2f6126ef670cca6c8436a09e483bf326218c00f236cbf0"
+        }
+      ],
+      "reason": "Moving source checklist escapes configured text and uses the reviewed official-link builder; fixed warning structure only."
+    },
+    {
+      "file": "dist/moving-ui.js",
+      "name": "legHTML",
+      "fingerprint": "32e9126a705d2254def7a5dd4a9b3e16b142ef2ad9af7d9985c39a7883df3a6a",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "972db98aad8229360d2f6126ef670cca6c8436a09e483bf326218c00f236cbf0"
+        }
+      ],
+      "reason": "Moving-leg renderer checks the moving record, escapes free-text history/addresses and uses validated dates/revisions plus fixed side/state labels. Exact definition and caller contexts pinned."
+    },
+    {
+      "file": "dist/moving-ui.js",
+      "name": "benefitsHTML",
+      "fingerprint": "9a23f692d52a81764e9abafa8e7308164c25f142ea1f2fb7b54cfb8e9f21dd36",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "972db98aad8229360d2f6126ef670cca6c8436a09e483bf326218c00f236cbf0"
+        }
+      ],
+      "reason": "Optional Benefits follow-up renders validated move history, escaped references/notes and fixed stages; no benefit evidence or arbitrary HTML is accepted."
+    },
+    {
+      "file": "dist/moving-ui.js",
+      "name": "followHTML",
+      "fingerprint": "b4b284894892c1608c6d503d2d6c850b7e033ece7a70ee73c8aa185fd57cccb6",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "972db98aad8229360d2f6126ef670cca6c8436a09e483bf326218c00f236cbf0"
+        }
+      ],
+      "reason": "Moving follow-up controls use fixed enum labels and boolean state; source links and resident values use reviewed escaping helpers."
+    },
+    {
+      "file": "dist/payment-change-ui.js",
+      "name": "pcLink",
+      "fingerprint": "dc0c622bf550cb7d3ac25a8016a556a53a1884a454efaf86472423ffde301f0b",
+      "callers": [
+        {
+          "name": "open",
+          "fingerprint": "0ac37aca16d6466e3c3a5d6cf6fbb6f57fe1daaf8d563df43878d3ad38b9c02b"
+        }
+      ],
+      "reason": "Official-link HTML helper escapes both URL/label and restricts or selects source-configured destinations. Exact helper and caller contexts are pinned; no raw document markup."
+    },
+    {
+      "file": "dist/payment-change-ui.js",
+      "name": "field",
+      "fingerprint": "fbe525dba87a7777d4b7dca57691bc24e18b86dcafe107a564764f9f1f622499",
+      "callers": [
+        {
+          "name": "open",
+          "fingerprint": "0ac37aca16d6466e3c3a5d6cf6fbb6f57fe1daaf8d563df43878d3ad38b9c02b"
+        }
+      ],
+      "reason": "Local field factory escapes resident values; names/labels/limits are fixed schema parameters at the pinned reviewed callers."
+    },
+    {
+      "file": "dist/premium-ui.js",
+      "name": "premiumLink",
+      "fingerprint": "b1c3f1c6b52081584f7583d3e99f5374aa4ba6c511159d13fd928d537526019e",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "2f7f8793b50848110041d14bff61a06bdfabec24c622d6884ad3405fcf707655"
+        }
+      ],
+      "reason": "Official-link HTML helper escapes both URL/label and restricts or selects source-configured destinations. Exact helper and caller contexts are pinned; no raw document markup."
+    },
+    {
+      "file": "dist/refund-ui.js",
+      "name": "refundLink",
+      "fingerprint": "0eb9ce075104335650b7fd9e62c7848ab030a1c69504024740622d91ab50a119",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "a438d6de23002f4e34aa99486927beec11fc242788ef3df6305693a9ee7b64bd"
+        },
+        {
+          "name": "updateRoute",
+          "fingerprint": "b79b218e911a24bf99064f43731a1c973bd1f1bda66db4dd11584a8efbd5f3ed"
+        }
+      ],
+      "reason": "Official-link HTML helper escapes both URL/label and restricts or selects source-configured destinations. Exact helper and caller contexts are pinned; no raw document markup."
+    },
+    {
+      "file": "dist/refund-ui.js",
+      "name": "field",
+      "fingerprint": "8e4998884d511bb2deee974eede001a8400faef94b3e7f0c9598c39433793bfa",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "a438d6de23002f4e34aa99486927beec11fc242788ef3df6305693a9ee7b64bd"
+        }
+      ],
+      "reason": "Local field factory escapes resident values; names/labels/limits are fixed schema parameters at the pinned reviewed callers."
+    },
+    {
+      "file": "dist/registration-progress-ui.js",
+      "name": "registrationLink",
+      "fingerprint": "2e54221135d01ec1818c291304adeaf9dad15f5293167e7644b59993af245601",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "dc5f8d8a26514d9d0f8be77ff29016761a4e1a372a5213979bea2c4ada8d6364"
+        }
+      ],
+      "reason": "Official-link HTML helper escapes both URL/label and restricts or selects source-configured destinations. Exact helper and caller contexts are pinned; no raw document markup."
+    },
+    {
+      "file": "dist/vault-ui.js",
+      "name": "officialAccount",
+      "fingerprint": "86432728eff11fad9786a8589fdf4809ffa330dec1bcc3eaf630e41e44e7bce9",
+      "callers": [
+        {
+          "name": "render",
+          "fingerprint": "ea4866f13ea7dd6c2d82ef731674c60ed032971f6e118256512673ec3b9ce28d"
+        }
+      ],
+      "reason": "Official-link HTML helper escapes both URL/label and restricts or selects source-configured destinations. Exact helper and caller contexts are pinned; no raw document markup."
+    }
+  ],
+  "fragments": [
+    {
+      "file": "dist/app.js",
+      "name": "content",
+      "definition": "modal",
+      "within": "modal",
+      "fingerprint": "07380ad47c3981c3d01a2b14d85622a2a136a4a06f5e3f8626de23e2bfaae1fe",
+      "reason": "Modal content passthrough: title is escaped separately; every named modal call is checked as an HTML sink. This exception is restricted to the exact modal definition."
+    },
+    {
+      "file": "dist/app.js",
+      "name": "actions",
+      "definition": "renderResidentGate",
+      "within": "renderResidentGate",
+      "fingerprint": "bb39357715c7220ea5aaf0b5fc229f322dee0f2e9142355d791a3cd40d2a99df",
+      "reason": "Authentication actions are fixed buttons/links or static help text selected by gate phase. This exception is restricted to the reviewed gate function."
+    },
+    {
+      "file": "dist/app.js",
+      "name": "banner",
+      "definition": "render",
+      "within": "render",
+      "fingerprint": "e98a6a1eca949e88a3c6f9702921966be37a13c996fb324ccc11d9f14e96816b",
+      "reason": "Banner is built solely from fixed template structure, escaped storageWarning and reviewed button calls. Exact render function context pinned."
+    },
+    {
+      "file": "dist/vault-ui.js",
+      "name": "skipButton",
+      "definition": "initVault",
+      "within": "initVault",
+      "fingerprint": "2e766ed5a7bd4b6671e59bf02b5c3197aebcda36601ebf917e6a3f93fd76ff4c",
+      "reason": "Fixed literal Skip button, defined in this module; only use inside the reviewed vault controller is permitted."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "demo": false,
+  "council": "newham",
+  "accounts": {
+    "newham": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-newham",
+          "type": "refund",
+          "title": "Check and track a council tax refund",
+          "status": "Awaiting council",
+          "due": "",
+          "urgent": false,
+          "notes": "",
+          "logs": [
+            {
+              "date": "2026-12-02",
+              "text": "Refund tracking: Request sent — recorded by you on 2026-12-02. Recorded by the resident; Borough did not contact the council."
+            }
+          ],
+          "dateKind": "check",
+          "checkDate": "",
+          "refund": {
+            "version": 1,
+            "councilId": "newham",
+            "mode": "request",
+            "accountReference": "SYNTHETIC-V28-NEWHAM",
+            "taxYear": "2026/2027",
+            "creditPence": 12500,
+            "sourceKind": "resident",
+            "sourceReference": "Synthetic credit statement",
+            "sourceDate": "2026-12-01",
+            "requestedPence": 12500,
+            "reviewedOn": "2026-12-04",
+            "sentOn": "2026-12-02",
+            "acknowledgedOn": "",
+            "acknowledgementReference": "",
+            "chasedOn": "",
+            "receivedPence": null,
+            "receivedOn": "",
+            "checkDate": ""
+          }
+        }
+      ],
+      "payments": []
+    },
+    "southwark": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-southwark",
+          "type": "refund",
+          "title": "Check and track a council tax refund",
+          "status": "Awaiting council",
+          "due": "",
+          "urgent": false,
+          "notes": "",
+          "logs": [
+            {
+              "date": "2026-12-02",
+              "text": "Refund tracking: Request sent — recorded by you on 2026-12-02. Recorded by the resident; Borough did not contact the council."
+            }
+          ],
+          "dateKind": "check",
+          "checkDate": "",
+          "refund": {
+            "version": 1,
+            "councilId": "southwark",
+            "mode": "request",
+            "accountReference": "SYNTHETIC-V28-SOUTHWARK",
+            "taxYear": "2026/2027",
+            "creditPence": 12500,
+            "sourceKind": "resident",
+            "sourceReference": "Synthetic credit statement",
+            "sourceDate": "2026-12-01",
+            "requestedPence": 12500,
+            "reviewedOn": "2026-12-04",
+            "sentOn": "2026-12-02",
+            "acknowledgedOn": "",
+            "acknowledgementReference": "",
+            "chasedOn": "",
+            "receivedPence": null,
+            "receivedOn": "",
+            "checkDate": "",
+            "routeKind": "standard"
+          }
+        }
+      ],
+      "payments": []
+    }
+  }
+}

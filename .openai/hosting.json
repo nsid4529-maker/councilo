@@ -1,0 +1,8 @@
+{
+  "project_id": "your-project-id",
+  "r2": "VAULT_BUCKET",
+  "d1": null,
+  "capabilities": [
+    "mcp"
+  ]
+}

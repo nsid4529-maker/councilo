@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "demo": false,
+  "council": "newham",
+  "accounts": {
+    "newham": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-newham",
+          "type": "registration",
+          "title": "Register Council Tax / find my account reference",
+          "status": "Awaiting council",
+          "urgent": false,
+          "notes": "Keep your council registration acknowledgement, check post and bill messages, and prepare a chase if the account reference or first bill is missing. No council response time is assumed.",
+          "logs": [
+            {
+              "date": "2026-12-01",
+              "text": "I registered with Council Tax. Reference: SYNTHETIC-REG. Synthetic registration record\nResident record only; Borough made no council contact."
+            }
+          ],
+          "due": "2026-12-08",
+          "checkDate": "2026-12-08",
+          "dateKind": "check",
+          "registrationProgress": {
+            "version": 1,
+            "councilId": "newham",
+            "address": "1 Synthetic Road",
+            "postcode": "E1 1AA",
+            "moveDate": "2026-11-01",
+            "checkDate": "2026-12-08",
+            "draft": "",
+            "events": [
+              {
+                "id": "10000000-0000-4000-8000-000000000013",
+                "kind": "registered",
+                "date": "2026-12-01",
+                "reference": "SYNTHETIC-REG",
+                "note": "Synthetic registration record",
+                "snapshot": {
+                  "address": "1 Synthetic Road",
+                  "postcode": "E1 1AA",
+                  "moveDate": "2026-11-01",
+                  "draft": ""
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "payments": []
+    },
+    "southwark": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-southwark",
+          "type": "registration",
+          "title": "Register Council Tax / find my account reference",
+          "status": "Awaiting council",
+          "urgent": false,
+          "notes": "Keep your council registration acknowledgement, check post and bill messages, and prepare a chase if the account reference or first bill is missing. No council response time is assumed.",
+          "logs": [
+            {
+              "date": "2026-12-01",
+              "text": "I registered with Council Tax. Reference: SYNTHETIC-REG. Synthetic registration record\nResident record only; Borough made no council contact."
+            }
+          ],
+          "due": "2026-12-08",
+          "checkDate": "2026-12-08",
+          "dateKind": "check",
+          "registrationProgress": {
+            "version": 1,
+            "councilId": "southwark",
+            "address": "1 Synthetic Road",
+            "postcode": "E1 1AA",
+            "moveDate": "2026-11-01",
+            "checkDate": "2026-12-08",
+            "draft": "",
+            "events": [
+              {
+                "id": "10000000-0000-4000-8000-000000000014",
+                "kind": "registered",
+                "date": "2026-12-01",
+                "reference": "SYNTHETIC-REG",
+                "note": "Synthetic registration record",
+                "snapshot": {
+                  "address": "1 Synthetic Road",
+                  "postcode": "E1 1AA",
+                  "moveDate": "2026-11-01",
+                  "draft": ""
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "payments": []
+    }
+  }
+}

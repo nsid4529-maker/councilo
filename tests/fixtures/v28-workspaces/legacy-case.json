@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "demo": false,
+  "council": "newham",
+  "accounts": {
+    "newham": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-newham",
+          "type": "query",
+          "title": "Synthetic v28 case",
+          "status": "Awaiting council",
+          "due": "2026-12-12",
+          "urgent": true,
+          "notes": "Synthetic preserved notes",
+          "logs": [
+            {
+              "date": "2026-12-01",
+              "text": "Synthetic original contact"
+            }
+          ],
+          "deadline": "2026-12-12",
+          "checkDate": "2026-12-08",
+          "dateKind": "notice"
+        }
+      ],
+      "payments": []
+    },
+    "southwark": {
+      "profile": {
+        "adults": 1,
+        "tenure": "unknown",
+        "referenceReady": false,
+        "paperless": "Not requested"
+      },
+      "cases": [
+        {
+          "id": "synthetic-v28-southwark",
+          "type": "query",
+          "title": "Synthetic v28 case",
+          "status": "Awaiting council",
+          "due": "2026-12-12",
+          "urgent": true,
+          "notes": "Synthetic preserved notes",
+          "logs": [
+            {
+              "date": "2026-12-01",
+              "text": "Synthetic original contact"
+            }
+          ],
+          "deadline": "2026-12-12",
+          "checkDate": "2026-12-08",
+          "dateKind": "notice"
+        }
+      ],
+      "payments": []
+    }
+  }
+}
